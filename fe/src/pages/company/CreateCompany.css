@@ -1,0 +1,173 @@
+.create-company-page {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 40px 48px;
+  color: #17211d;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.5;
+  --create-company-border: #e4e9e6;
+  --create-company-muted: #748078;
+}
+
+.company-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 28px;
+  color: #28704b;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.company-back-link:hover {
+  color: #145a37;
+  text-decoration: underline;
+}
+
+.create-company-header {
+  margin-bottom: 24px;
+}
+
+.create-company-header h1 {
+  margin: 0;
+  color: #17211d;
+  font-size: 32px;
+  font-weight: 650;
+  letter-spacing: -0.8px;
+}
+
+.create-company-subtitle {
+  margin-top: 6px;
+  color: var(--create-company-muted);
+}
+
+.create-company-form {
+  max-width: 900px;
+  padding: 26px;
+  border: 1px solid var(--create-company-border);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgb(22 37 28 / 4%);
+}
+
+.create-company-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 20px;
+}
+
+.create-company-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 7px;
+  color: #39463e;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.create-company-field input,
+.create-company-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 11px;
+  border: 1px solid #dfe5e1;
+  border-radius: 7px;
+  outline: 0;
+  background: #fff;
+  color: #17211d;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.create-company-field input:focus,
+.create-company-field textarea:focus {
+  border-color: #64a983;
+  box-shadow: 0 0 0 3px rgb(22 121 74 / 10%);
+}
+
+.create-company-field textarea {
+  resize: vertical;
+}
+
+.create-company-field-full {
+  grid-column: 1 / -1;
+}
+
+.create-company-error {
+  margin-top: 18px;
+  color: #b42318;
+  font-size: 13px;
+}
+
+.create-company-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #edf0ee;
+}
+
+.company-cancel-button,
+.company-submit-button {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+  border-radius: 7px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.company-cancel-button {
+  border: 1px solid var(--create-company-border);
+  background: #fff;
+  color: #455149;
+}
+
+.company-submit-button {
+  border: 0;
+  background: #16794a;
+  color: #fff;
+}
+
+.company-submit-button:hover:not(:disabled) {
+  background: #12663e;
+}
+
+.company-submit-button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+@media (max-width: 700px) {
+  .create-company-page {
+    padding: 28px 16px;
+  }
+
+  .create-company-header h1 {
+    font-size: 28px;
+  }
+
+  .create-company-form {
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .create-company-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .create-company-field-full {
+    grid-column: auto;
+  }
+}

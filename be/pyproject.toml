@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "boto3>=1.45.7",
     "deprecated>=1.2.18",
     "fastapi[standard]>=0.162.5",
     "google-adk>=1.1.1",

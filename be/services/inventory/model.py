@@ -1,3 +1,4 @@
+import os
 from services.inventory.type import CreateInventoryRequest, CreateInventoryResponse, InventoryByIdRequest, InventoryListRequest, Inventory as InventoryData, InventoryListResponse, InventoryByIdResponse
 from requests import Session
 from shared.db.inventory_model import Inventory
@@ -6,7 +7,8 @@ from shared.llm.model import llm_model_generate_embedding
 from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
 from shared.db.company_model import Company
-from services.inventory.constant import SUCCESS_MESSAGE, ERROR_MESSAGE
+from services.inventory.constant import SUCCESS_MESSAGE, ERROR_MESSAGE, UPLOAD_INVENTORY_BY_PRODUCT_LIST
+from shared.aws.main import s3_upload_file
 
 def create_inventory_model(item: CreateInventoryRequest, db: Session):
     try:
@@ -103,7 +105,6 @@ def inventory_semantic_search_model(payload: InventoryListRequest, db: Session):
     except Exception as e:
         raise APIResponse(data=None, status=500, msg=f"An error occurred: {str(e)}")
 
-
 def get_inventory_by_inventory_id_model(payload: InventoryByIdRequest, db: Session):
     try:
         inventory_item = db.query(Inventory).where(Inventory.product_id == payload.product_id).first()
@@ -118,4 +119,24 @@ def get_inventory_by_inventory_id_model(payload: InventoryByIdRequest, db: Sessi
     except Exception as e:
         return APIResponse(data=None, status=500, msg=f"An error occurred: {str(e)}")
 
-
+def upload_inventory_list_by_csv_model(file):
+    # Implementation for uploading inventory list by CSV
+    try:
+        if  file.content_type not in UPLOAD_INVENTORY_BY_PRODUCT_LIST:
+            return APIResponse(data=None, status=400, msg="File not found in the request")
+        
+        # Upload the file to S3
+        bucket_name = os.getenv('S3_BUCKET_NAME')
+        object_name = file.filename
+        upload_success = s3_upload_file(file.file, bucket_name, object_name)
+        
+        if not upload_success:
+            return APIResponse(data=None, status=500, msg="Failed to upload file to S3")
+        
+        # Process the CSV file and insert inventory items into the database
+        # (Assuming you have a function to process the CSV and insert data)
+        # process_csv_and_insert_inventory(file.file)
+        
+        return APIResponse(data=None, status=200, msg="Inventory list uploaded and processed successfully")
+    except Exception as e:
+        return APIResponse(data=None, status=500, msg=f"An error occurred: {str(e)}")

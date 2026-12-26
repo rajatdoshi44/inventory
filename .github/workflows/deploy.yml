@@ -40,5 +40,6 @@ jobs:
             git -C ~/app pull --ff-only origin main
             cd ~/app/fe
             npm ci
+            npm install
             npm run build
-            pm2 restart inventory
+            pm2 restart app

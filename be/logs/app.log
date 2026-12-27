@@ -8196,3 +8196,1738 @@ ValueError: [TypeError("'coroutine' object is not iterable"), TypeError('vars() 
 2026-12-27 13:04:18.334 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
 2026-12-27 13:04:18.337 | INFO     | google.genai.chats:send_message:353 | AFC remote call 2 is done.
 2026-12-27 13:04:18.339 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:56905 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 17:17:20.404 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 17:17:21.853 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 17:17:21.860 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 17:17:23.935 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 17:17:23.947 | INFO     | google.genai.chats:send_message:353 | AFC remote call 2 is done.
+2026-12-27 17:17:23.950 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:58081 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 17:18:00.877 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:58107 - "GET /docs HTTP/1.1" 200
+2026-12-27 17:18:00.976 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:58107 - "GET /openapi.json HTTP/1.1" 200
+2026-12-27 17:18:12.844 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:58117 - "GET /users?offset=0&limit=50 HTTP/1.1" 200
+2026-12-27 17:19:51.197 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:19:51.226 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:19:51.232 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:19:51.242 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:19:51.271 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:19:51.310 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:19:51.317 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:19:51.318 | INFO     | uvicorn.server:_serve:113 | Finished server process [96614]
+2026-12-27 17:19:51.327 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:19:51.327 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:19:51.327 | INFO     | uvicorn.server:_serve:113 | Finished server process [96651]
+2026-12-27 17:19:51.333 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:19:51.334 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:19:51.334 | INFO     | uvicorn.server:_serve:113 | Finished server process [96615]
+2026-12-27 17:19:51.351 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:19:51.357 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:19:51.358 | INFO     | uvicorn.server:_serve:113 | Finished server process [96613]
+2026-12-27 17:19:51.376 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:19:51.381 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:19:51.382 | INFO     | uvicorn.server:_serve:113 | Finished server process [96657]
+2026-12-27 17:19:51.681 | INFO     | uvicorn.server:_serve:103 | Started server process [16001]
+2026-12-27 17:19:51.682 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:19:51.682 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:19:51.796 | INFO     | uvicorn.server:_serve:103 | Started server process [15998]
+2026-12-27 17:19:51.796 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:19:51.797 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:19:51.802 | INFO     | uvicorn.server:_serve:103 | Started server process [16000]
+2026-12-27 17:19:51.802 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:19:51.802 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:19:51.991 | INFO     | uvicorn.server:_serve:103 | Started server process [15999]
+2026-12-27 17:19:51.991 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:19:51.992 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:19:51.992 | INFO     | uvicorn.server:_serve:103 | Started server process [15997]
+2026-12-27 17:19:51.992 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:19:51.993 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:20:46.135 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:20:46.136 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:20:46.136 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:20:46.138 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:20:46.140 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:20:46.237 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:20:46.237 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:20:46.238 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:20:46.238 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:20:46.238 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:20:46.239 | INFO     | uvicorn.server:_serve:113 | Finished server process [16000]
+2026-12-27 17:20:46.239 | INFO     | uvicorn.server:_serve:113 | Finished server process [15998]
+2026-12-27 17:20:46.239 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:20:46.239 | INFO     | uvicorn.server:_serve:113 | Finished server process [16001]
+2026-12-27 17:20:46.239 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:20:46.240 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:20:46.240 | INFO     | uvicorn.server:_serve:113 | Finished server process [15999]
+2026-12-27 17:20:46.241 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:20:46.242 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:20:46.242 | INFO     | uvicorn.server:_serve:113 | Finished server process [15997]
+2026-12-27 17:20:46.504 | INFO     | uvicorn.server:_serve:103 | Started server process [16131]
+2026-12-27 17:20:46.505 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:20:46.505 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:20:46.589 | INFO     | uvicorn.server:_serve:103 | Started server process [16132]
+2026-12-27 17:20:46.589 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:20:46.589 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:20:46.595 | INFO     | uvicorn.server:_serve:103 | Started server process [16133]
+2026-12-27 17:20:46.595 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:20:46.596 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:20:46.788 | INFO     | uvicorn.server:_serve:103 | Started server process [16134]
+2026-12-27 17:20:46.788 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:20:46.788 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:20:46.793 | INFO     | uvicorn.server:_serve:103 | Started server process [16135]
+2026-12-27 17:20:46.794 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:20:46.794 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:21:17.012 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:21:17.089 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:21:17.089 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:21:17.095 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:21:17.101 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:21:17.113 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:21:17.114 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:21:17.114 | INFO     | uvicorn.server:_serve:113 | Finished server process [16131]
+2026-12-27 17:21:17.190 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:21:17.190 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:21:17.191 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:21:17.191 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:21:17.191 | INFO     | uvicorn.server:_serve:113 | Finished server process [16134]
+2026-12-27 17:21:17.191 | INFO     | uvicorn.server:_serve:113 | Finished server process [16135]
+2026-12-27 17:21:17.197 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:21:17.197 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:21:17.197 | INFO     | uvicorn.server:_serve:113 | Finished server process [16133]
+2026-12-27 17:21:17.203 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:21:17.203 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:21:17.203 | INFO     | uvicorn.server:_serve:113 | Finished server process [16132]
+2026-12-27 17:21:17.358 | INFO     | uvicorn.server:_serve:103 | Started server process [16199]
+2026-12-27 17:21:17.358 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:21:17.358 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:21:17.514 | INFO     | uvicorn.server:_serve:103 | Started server process [16202]
+2026-12-27 17:21:17.514 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:21:17.514 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:21:17.519 | INFO     | uvicorn.server:_serve:103 | Started server process [16203]
+2026-12-27 17:21:17.519 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:21:17.519 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:21:17.714 | INFO     | uvicorn.server:_serve:103 | Started server process [16200]
+2026-12-27 17:21:17.714 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:21:17.714 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:21:17.717 | INFO     | uvicorn.server:_serve:103 | Started server process [16201]
+2026-12-27 17:21:17.718 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:21:17.718 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:25:54.447 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:25:54.467 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:25:54.470 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:25:54.481 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:25:54.506 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:25:54.549 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:25:54.550 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:25:54.550 | INFO     | uvicorn.server:_serve:113 | Finished server process [16200]
+2026-12-27 17:25:54.568 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:25:54.568 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:25:54.569 | INFO     | uvicorn.server:_serve:113 | Finished server process [16199]
+2026-12-27 17:25:54.571 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:25:54.572 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:25:54.572 | INFO     | uvicorn.server:_serve:113 | Finished server process [16203]
+2026-12-27 17:25:54.583 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:25:54.583 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:25:54.583 | INFO     | uvicorn.server:_serve:113 | Finished server process [16202]
+2026-12-27 17:25:54.608 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:25:54.608 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:25:54.609 | INFO     | uvicorn.server:_serve:113 | Finished server process [16201]
+2026-12-27 17:25:54.866 | INFO     | uvicorn.server:_serve:103 | Started server process [16686]
+2026-12-27 17:25:54.866 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:25:54.867 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:25:55.040 | INFO     | uvicorn.server:_serve:103 | Started server process [16687]
+2026-12-27 17:25:55.040 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:25:55.041 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:25:55.041 | INFO     | uvicorn.server:_serve:103 | Started server process [16688]
+2026-12-27 17:25:55.041 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:25:55.041 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:25:55.223 | INFO     | uvicorn.server:_serve:103 | Started server process [16685]
+2026-12-27 17:25:55.223 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:25:55.224 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:25:55.238 | INFO     | uvicorn.server:_serve:103 | Started server process [16689]
+2026-12-27 17:25:55.238 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:25:55.238 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:26:19.571 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:26:19.580 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:26:19.580 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:26:19.581 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:26:19.619 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:26:19.673 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:26:19.674 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:26:19.674 | INFO     | uvicorn.server:_serve:113 | Finished server process [16685]
+2026-12-27 17:26:19.680 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:26:19.681 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:26:19.681 | INFO     | uvicorn.server:_serve:113 | Finished server process [16687]
+2026-12-27 17:26:19.682 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:26:19.682 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:26:19.682 | INFO     | uvicorn.server:_serve:113 | Finished server process [16688]
+2026-12-27 17:26:19.683 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:26:19.684 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:26:19.684 | INFO     | uvicorn.server:_serve:113 | Finished server process [16689]
+2026-12-27 17:26:19.721 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:26:19.721 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:26:19.721 | INFO     | uvicorn.server:_serve:113 | Finished server process [16686]
+2026-12-27 17:26:19.960 | INFO     | uvicorn.server:_serve:103 | Started server process [16755]
+2026-12-27 17:26:19.961 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:26:19.961 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:26:20.036 | INFO     | uvicorn.server:_serve:103 | Started server process [16753]
+2026-12-27 17:26:20.036 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:26:20.036 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:26:20.037 | INFO     | uvicorn.server:_serve:103 | Started server process [16752]
+2026-12-27 17:26:20.037 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:26:20.037 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:26:20.220 | INFO     | uvicorn.server:_serve:103 | Started server process [16751]
+2026-12-27 17:26:20.220 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:26:20.220 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:26:20.225 | INFO     | uvicorn.server:_serve:103 | Started server process [16754]
+2026-12-27 17:26:20.225 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:26:20.225 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:26:56.070 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:26:56.075 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:26:56.087 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:26:56.090 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:26:56.129 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:26:56.172 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:26:56.172 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:26:56.172 | INFO     | uvicorn.server:_serve:113 | Finished server process [16751]
+2026-12-27 17:26:56.176 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:26:56.176 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:26:56.176 | INFO     | uvicorn.server:_serve:113 | Finished server process [16754]
+2026-12-27 17:26:56.188 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:26:56.189 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:26:56.189 | INFO     | uvicorn.server:_serve:113 | Finished server process [16753]
+2026-12-27 17:26:56.191 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:26:56.191 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:26:56.191 | INFO     | uvicorn.server:_serve:113 | Finished server process [16752]
+2026-12-27 17:26:56.231 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:26:56.231 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:26:56.231 | INFO     | uvicorn.server:_serve:113 | Finished server process [16755]
+2026-12-27 17:26:56.475 | INFO     | uvicorn.server:_serve:103 | Started server process [16826]
+2026-12-27 17:26:56.476 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:26:56.476 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:26:56.533 | INFO     | uvicorn.server:_serve:103 | Started server process [16825]
+2026-12-27 17:26:56.533 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:26:56.533 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:26:56.533 | INFO     | uvicorn.server:_serve:103 | Started server process [16824]
+2026-12-27 17:26:56.534 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:26:56.534 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:26:56.706 | INFO     | uvicorn.server:_serve:103 | Started server process [16822]
+2026-12-27 17:26:56.706 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:26:56.706 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:26:56.709 | INFO     | uvicorn.server:_serve:103 | Started server process [16823]
+2026-12-27 17:26:56.709 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:26:56.709 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:27:14.517 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:27:14.517 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:27:14.558 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:27:14.584 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:27:14.589 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:27:14.618 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:27:14.618 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:27:14.618 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:27:14.618 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:27:14.619 | INFO     | uvicorn.server:_serve:113 | Finished server process [16824]
+2026-12-27 17:27:14.619 | INFO     | uvicorn.server:_serve:113 | Finished server process [16825]
+2026-12-27 17:27:14.659 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:27:14.660 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:27:14.660 | INFO     | uvicorn.server:_serve:113 | Finished server process [16826]
+2026-12-27 17:27:14.685 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:27:14.685 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:27:14.686 | INFO     | uvicorn.server:_serve:113 | Finished server process [16822]
+2026-12-27 17:27:14.690 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:27:14.690 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:27:14.690 | INFO     | uvicorn.server:_serve:113 | Finished server process [16823]
+2026-12-27 17:27:14.912 | INFO     | uvicorn.server:_serve:103 | Started server process [16891]
+2026-12-27 17:27:14.913 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:27:14.913 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:27:14.939 | INFO     | uvicorn.server:_serve:103 | Started server process [16890]
+2026-12-27 17:27:14.939 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:27:14.940 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:27:14.955 | INFO     | uvicorn.server:_serve:103 | Started server process [16889]
+2026-12-27 17:27:14.955 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:27:14.955 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:27:15.193 | INFO     | uvicorn.server:_serve:103 | Started server process [16892]
+2026-12-27 17:27:15.193 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:27:15.194 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:27:15.194 | INFO     | uvicorn.server:_serve:103 | Started server process [16893]
+2026-12-27 17:27:15.194 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:27:15.194 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:31:16.151 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:31:16.153 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:31:16.223 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:31:16.249 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:31:16.250 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:31:16.253 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:31:16.253 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:31:16.254 | INFO     | uvicorn.server:_serve:113 | Finished server process [16892]
+2026-12-27 17:31:16.254 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:31:16.255 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:31:16.255 | INFO     | uvicorn.server:_serve:113 | Finished server process [16893]
+2026-12-27 17:31:16.324 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:31:16.325 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:31:16.325 | INFO     | uvicorn.server:_serve:113 | Finished server process [16891]
+2026-12-27 17:31:16.349 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:31:16.349 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:31:16.349 | INFO     | uvicorn.server:_serve:113 | Finished server process [16889]
+2026-12-27 17:31:16.352 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:31:16.352 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:31:16.353 | INFO     | uvicorn.server:_serve:113 | Finished server process [16890]
+2026-12-27 17:31:16.565 | INFO     | uvicorn.server:_serve:103 | Started server process [17394]
+2026-12-27 17:31:16.565 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:31:16.565 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:31:16.666 | INFO     | uvicorn.server:_serve:103 | Started server process [17395]
+2026-12-27 17:31:16.666 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:31:16.667 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:31:16.667 | INFO     | uvicorn.server:_serve:103 | Started server process [17396]
+2026-12-27 17:31:16.667 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:31:16.668 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:31:16.803 | INFO     | uvicorn.server:_serve:103 | Started server process [17392]
+2026-12-27 17:31:16.803 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:31:16.804 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:31:16.806 | INFO     | uvicorn.server:_serve:103 | Started server process [17393]
+2026-12-27 17:31:16.807 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:31:16.807 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:31:41.917 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:31:41.922 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:31:41.960 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:31:41.965 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:31:42.018 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:31:42.018 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:31:42.018 | INFO     | uvicorn.server:_serve:113 | Finished server process [17395]
+2026-12-27 17:31:42.020 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:31:42.023 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:31:42.023 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:31:42.023 | INFO     | uvicorn.server:_serve:113 | Finished server process [17396]
+2026-12-27 17:31:42.062 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:31:42.062 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:31:42.062 | INFO     | uvicorn.server:_serve:113 | Finished server process [17392]
+2026-12-27 17:31:42.066 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:31:42.066 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:31:42.067 | INFO     | uvicorn.server:_serve:113 | Finished server process [17393]
+2026-12-27 17:31:42.122 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:31:42.122 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:31:42.122 | INFO     | uvicorn.server:_serve:113 | Finished server process [17394]
+2026-12-27 17:31:42.347 | INFO     | uvicorn.server:_serve:103 | Started server process [17495]
+2026-12-27 17:31:42.347 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:31:42.347 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:31:42.363 | INFO     | uvicorn.server:_serve:103 | Started server process [17498]
+2026-12-27 17:31:42.363 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:31:42.363 | INFO     | uvicorn.server:_serve:103 | Started server process [17494]
+2026-12-27 17:31:42.363 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:31:42.364 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:31:42.364 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:31:42.567 | INFO     | uvicorn.server:_serve:103 | Started server process [17496]
+2026-12-27 17:31:42.567 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:31:42.568 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:31:42.568 | INFO     | uvicorn.server:_serve:103 | Started server process [17497]
+2026-12-27 17:31:42.569 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:31:42.569 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:33:38.305 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:33:38.306 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:33:38.307 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:33:38.407 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:33:38.407 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:33:38.407 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:33:38.408 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:33:38.408 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:33:38.409 | INFO     | uvicorn.server:_serve:113 | Finished server process [17495]
+2026-12-27 17:33:38.409 | INFO     | uvicorn.server:_serve:113 | Finished server process [17498]
+2026-12-27 17:33:38.409 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:33:38.409 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:33:38.410 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:33:38.410 | INFO     | uvicorn.server:_serve:113 | Finished server process [17496]
+2026-12-27 17:33:38.509 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:33:38.509 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:33:38.509 | INFO     | uvicorn.server:_serve:113 | Finished server process [17494]
+2026-12-27 17:33:38.511 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:33:38.511 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:33:38.511 | INFO     | uvicorn.server:_serve:113 | Finished server process [17497]
+2026-12-27 17:33:38.661 | INFO     | uvicorn.server:_serve:103 | Started server process [17729]
+2026-12-27 17:33:38.661 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:33:38.662 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:33:38.765 | INFO     | uvicorn.server:_serve:103 | Started server process [17730]
+2026-12-27 17:33:38.765 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:33:38.765 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:33:38.836 | INFO     | uvicorn.server:_serve:103 | Started server process [17732]
+2026-12-27 17:33:38.836 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:33:38.836 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:33:38.962 | INFO     | uvicorn.server:_serve:103 | Started server process [17731]
+2026-12-27 17:33:38.962 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:33:38.963 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:33:39.022 | INFO     | uvicorn.server:_serve:103 | Started server process [17733]
+2026-12-27 17:33:39.022 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:33:39.022 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:33:55.327 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:33:55.332 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:33:55.390 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:33:55.403 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:33:55.421 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:33:55.428 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:33:55.429 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:33:55.429 | INFO     | uvicorn.server:_serve:113 | Finished server process [17731]
+2026-12-27 17:33:55.434 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:33:55.435 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:33:55.435 | INFO     | uvicorn.server:_serve:113 | Finished server process [17730]
+2026-12-27 17:33:55.491 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:33:55.492 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:33:55.492 | INFO     | uvicorn.server:_serve:113 | Finished server process [17733]
+2026-12-27 17:33:55.504 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:33:55.505 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:33:55.505 | INFO     | uvicorn.server:_serve:113 | Finished server process [17732]
+2026-12-27 17:33:55.523 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:33:55.523 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:33:55.524 | INFO     | uvicorn.server:_serve:113 | Finished server process [17729]
+2026-12-27 17:33:55.757 | INFO     | uvicorn.server:_serve:103 | Started server process [17799]
+2026-12-27 17:33:55.757 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:33:55.757 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:33:55.792 | INFO     | uvicorn.server:_serve:103 | Started server process [17796]
+2026-12-27 17:33:55.792 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:33:55.793 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:33:55.826 | INFO     | uvicorn.server:_serve:103 | Started server process [17798]
+2026-12-27 17:33:55.826 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:33:55.827 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:33:55.989 | INFO     | uvicorn.server:_serve:103 | Started server process [17795]
+2026-12-27 17:33:55.989 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:33:55.989 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:33:56.014 | INFO     | uvicorn.server:_serve:103 | Started server process [17797]
+2026-12-27 17:33:56.014 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:33:56.014 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:34:09.122 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:34:09.122 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:34:09.147 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:34:09.160 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:34:09.187 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:34:09.223 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:34:09.224 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:34:09.224 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:34:09.224 | INFO     | uvicorn.server:_serve:113 | Finished server process [17796]
+2026-12-27 17:34:09.224 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:34:09.224 | INFO     | uvicorn.server:_serve:113 | Finished server process [17795]
+2026-12-27 17:34:09.249 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:34:09.249 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:34:09.249 | INFO     | uvicorn.server:_serve:113 | Finished server process [17797]
+2026-12-27 17:34:09.261 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:34:09.261 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:34:09.262 | INFO     | uvicorn.server:_serve:113 | Finished server process [17798]
+2026-12-27 17:34:09.289 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:34:09.289 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:34:09.289 | INFO     | uvicorn.server:_serve:113 | Finished server process [17799]
+2026-12-27 17:34:09.535 | INFO     | uvicorn.server:_serve:103 | Started server process [17830]
+2026-12-27 17:34:09.536 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:34:09.536 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:34:09.600 | INFO     | uvicorn.server:_serve:103 | Started server process [17826]
+2026-12-27 17:34:09.600 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:34:09.600 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:34:09.623 | INFO     | uvicorn.server:_serve:103 | Started server process [17829]
+2026-12-27 17:34:09.623 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:34:09.623 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:34:09.794 | INFO     | uvicorn.server:_serve:103 | Started server process [17827]
+2026-12-27 17:34:09.794 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:34:09.795 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:34:09.806 | INFO     | uvicorn.server:_serve:103 | Started server process [17828]
+2026-12-27 17:34:09.806 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:34:09.806 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:00.998 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:01.040 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:01.056 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:01.100 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:01.103 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:01.103 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:01.104 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:01.104 | INFO     | uvicorn.server:_serve:113 | Finished server process [17826]
+2026-12-27 17:35:01.141 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:01.141 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:01.141 | INFO     | uvicorn.server:_serve:113 | Finished server process [17829]
+2026-12-27 17:35:01.158 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:01.159 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:01.160 | INFO     | uvicorn.server:_serve:113 | Finished server process [17830]
+2026-12-27 17:35:01.201 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:01.202 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:01.202 | INFO     | uvicorn.server:_serve:113 | Finished server process [17828]
+2026-12-27 17:35:01.204 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:01.204 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:01.205 | INFO     | uvicorn.server:_serve:113 | Finished server process [17827]
+2026-12-27 17:35:01.413 | INFO     | uvicorn.server:_serve:103 | Started server process [17955]
+2026-12-27 17:35:01.413 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:01.413 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:01.488 | INFO     | uvicorn.server:_serve:103 | Started server process [17953]
+2026-12-27 17:35:01.488 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:01.489 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:01.755 | INFO     | uvicorn.server:_serve:103 | Started server process [17956]
+2026-12-27 17:35:01.755 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:01.756 | INFO     | uvicorn.server:_serve:103 | Started server process [17957]
+2026-12-27 17:35:01.756 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:01.756 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:01.756 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:06.641 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:06.667 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:06.704 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:06.705 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:06.742 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:06.743 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:06.743 | INFO     | uvicorn.server:_serve:113 | Finished server process [17953]
+2026-12-27 17:35:06.768 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:06.769 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:06.769 | INFO     | uvicorn.server:_serve:113 | Finished server process [17955]
+2026-12-27 17:35:06.806 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:06.806 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:06.806 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:06.806 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:06.806 | INFO     | uvicorn.server:_serve:113 | Finished server process [17957]
+2026-12-27 17:35:06.806 | INFO     | uvicorn.server:_serve:113 | Finished server process [17956]
+2026-12-27 17:35:07.024 | INFO     | uvicorn.server:_serve:103 | Started server process [17987]
+2026-12-27 17:35:07.024 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:07.024 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:07.097 | INFO     | uvicorn.server:_serve:103 | Started server process [17986]
+2026-12-27 17:35:07.097 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:07.097 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:07.342 | INFO     | uvicorn.server:_serve:103 | Started server process [17988]
+2026-12-27 17:35:07.342 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:07.342 | INFO     | uvicorn.server:_serve:103 | Started server process [17989]
+2026-12-27 17:35:07.342 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:07.342 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:07.342 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:11.947 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:11.972 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:11.987 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:11.987 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:12.048 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:12.048 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:12.048 | INFO     | uvicorn.server:_serve:113 | Finished server process [17986]
+2026-12-27 17:35:12.073 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:12.073 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:12.074 | INFO     | uvicorn.server:_serve:113 | Finished server process [17987]
+2026-12-27 17:35:12.088 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:12.088 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:12.088 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:12.088 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:12.088 | INFO     | uvicorn.server:_serve:113 | Finished server process [17988]
+2026-12-27 17:35:12.088 | INFO     | uvicorn.server:_serve:113 | Finished server process [17989]
+2026-12-27 17:35:12.233 | INFO     | uvicorn.server:_serve:103 | Started server process [17999]
+2026-12-27 17:35:12.233 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:12.234 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:12.315 | INFO     | uvicorn.server:_serve:103 | Started server process [18003]
+2026-12-27 17:35:12.315 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:12.315 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:12.364 | INFO     | uvicorn.server:_serve:103 | Started server process [18002]
+2026-12-27 17:35:12.364 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:12.364 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:12.597 | INFO     | uvicorn.server:_serve:103 | Started server process [18005]
+2026-12-27 17:35:12.597 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:12.598 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:12.598 | INFO     | uvicorn.server:_serve:103 | Started server process [18004]
+2026-12-27 17:35:12.598 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:12.598 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:18.527 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:18.557 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:18.558 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:18.579 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:18.596 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:35:18.629 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:18.629 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:18.630 | INFO     | uvicorn.server:_serve:113 | Finished server process [18002]
+2026-12-27 17:35:18.659 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:18.659 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:18.659 | INFO     | uvicorn.server:_serve:113 | Finished server process [18005]
+2026-12-27 17:35:18.660 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:18.660 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:18.660 | INFO     | uvicorn.server:_serve:113 | Finished server process [18004]
+2026-12-27 17:35:18.680 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:18.680 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:18.681 | INFO     | uvicorn.server:_serve:113 | Finished server process [18003]
+2026-12-27 17:35:18.697 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:35:18.697 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:35:18.697 | INFO     | uvicorn.server:_serve:113 | Finished server process [17999]
+2026-12-27 17:35:18.935 | INFO     | uvicorn.server:_serve:103 | Started server process [18035]
+2026-12-27 17:35:18.935 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:18.936 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:19.033 | INFO     | uvicorn.server:_serve:103 | Started server process [18032]
+2026-12-27 17:35:19.034 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:19.034 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:19.063 | INFO     | uvicorn.server:_serve:103 | Started server process [18036]
+2026-12-27 17:35:19.063 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:19.064 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:19.217 | INFO     | uvicorn.server:_serve:103 | Started server process [18034]
+2026-12-27 17:35:19.217 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:19.218 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:35:19.218 | INFO     | uvicorn.server:_serve:103 | Started server process [18033]
+2026-12-27 17:35:19.218 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:35:19.218 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:38:02.732 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:38:02.751 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:38:02.751 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:38:02.754 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:38:02.758 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:38:02.834 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:38:02.834 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:38:02.834 | INFO     | uvicorn.server:_serve:113 | Finished server process [18036]
+2026-12-27 17:38:02.852 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:38:02.853 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:38:02.853 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:38:02.853 | INFO     | uvicorn.server:_serve:113 | Finished server process [18035]
+2026-12-27 17:38:02.853 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:38:02.853 | INFO     | uvicorn.server:_serve:113 | Finished server process [18033]
+2026-12-27 17:38:02.855 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:38:02.855 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:38:02.855 | INFO     | uvicorn.server:_serve:113 | Finished server process [18032]
+2026-12-27 17:38:02.859 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:38:02.860 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:38:02.860 | INFO     | uvicorn.server:_serve:113 | Finished server process [18034]
+2026-12-27 17:38:03.088 | INFO     | uvicorn.server:_serve:103 | Started server process [18507]
+2026-12-27 17:38:03.088 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:38:03.089 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:38:03.179 | INFO     | uvicorn.server:_serve:103 | Started server process [18506]
+2026-12-27 17:38:03.179 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:38:03.179 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:38:03.193 | INFO     | uvicorn.server:_serve:103 | Started server process [18509]
+2026-12-27 17:38:03.193 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:38:03.193 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:38:03.378 | INFO     | uvicorn.server:_serve:103 | Started server process [18508]
+2026-12-27 17:38:03.379 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:38:03.379 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:38:03.383 | INFO     | uvicorn.server:_serve:103 | Started server process [18510]
+2026-12-27 17:38:03.383 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:38:03.383 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:09.727 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:09.727 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:09.746 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:09.749 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:09.772 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:09.828 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:09.828 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:09.828 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:09.828 | INFO     | uvicorn.server:_serve:113 | Finished server process [18506]
+2026-12-27 17:39:09.828 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:09.828 | INFO     | uvicorn.server:_serve:113 | Finished server process [18510]
+2026-12-27 17:39:09.847 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:09.847 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:09.847 | INFO     | uvicorn.server:_serve:113 | Finished server process [18508]
+2026-12-27 17:39:09.851 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:09.851 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:09.851 | INFO     | uvicorn.server:_serve:113 | Finished server process [18507]
+2026-12-27 17:39:09.873 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:09.874 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:09.874 | INFO     | uvicorn.server:_serve:113 | Finished server process [18509]
+2026-12-27 17:39:10.134 | INFO     | uvicorn.server:_serve:103 | Started server process [18666]
+2026-12-27 17:39:10.134 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:10.134 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:10.203 | INFO     | uvicorn.server:_serve:103 | Started server process [18663]
+2026-12-27 17:39:10.203 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:10.203 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:10.239 | INFO     | uvicorn.server:_serve:103 | Started server process [18667]
+2026-12-27 17:39:10.239 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:10.240 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:10.431 | INFO     | uvicorn.server:_serve:103 | Started server process [18664]
+2026-12-27 17:39:10.432 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:10.432 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:10.444 | INFO     | uvicorn.server:_serve:103 | Started server process [18665]
+2026-12-27 17:39:10.444 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:10.444 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:24.983 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:25.053 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:25.077 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:25.084 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:25.084 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:25.084 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:25.084 | INFO     | uvicorn.server:_serve:113 | Finished server process [18666]
+2026-12-27 17:39:25.084 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:25.154 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:25.154 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:25.154 | INFO     | uvicorn.server:_serve:113 | Finished server process [18663]
+2026-12-27 17:39:25.178 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:25.178 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:25.178 | INFO     | uvicorn.server:_serve:113 | Finished server process [18664]
+2026-12-27 17:39:25.185 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:25.185 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:25.185 | INFO     | uvicorn.server:_serve:113 | Finished server process [18667]
+2026-12-27 17:39:25.185 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:25.186 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:25.186 | INFO     | uvicorn.server:_serve:113 | Finished server process [18665]
+2026-12-27 17:39:25.306 | INFO     | uvicorn.server:_serve:103 | Started server process [18748]
+2026-12-27 17:39:25.306 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:25.307 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:25.524 | INFO     | uvicorn.server:_serve:103 | Started server process [18749]
+2026-12-27 17:39:25.524 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:25.525 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:25.543 | INFO     | uvicorn.server:_serve:103 | Started server process [18751]
+2026-12-27 17:39:25.543 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:25.543 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:25.733 | INFO     | uvicorn.server:_serve:103 | Started server process [18752]
+2026-12-27 17:39:25.733 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:25.733 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:25.735 | INFO     | uvicorn.server:_serve:103 | Started server process [18750]
+2026-12-27 17:39:25.736 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:25.736 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:31.973 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:31.989 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:31.992 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:31.999 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:32.011 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:32.074 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:32.075 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:32.075 | INFO     | uvicorn.server:_serve:113 | Finished server process [18748]
+2026-12-27 17:39:32.090 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:32.090 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:32.090 | INFO     | uvicorn.server:_serve:113 | Finished server process [18749]
+2026-12-27 17:39:32.093 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:32.093 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:32.093 | INFO     | uvicorn.server:_serve:113 | Finished server process [18752]
+2026-12-27 17:39:32.100 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:32.101 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:32.101 | INFO     | uvicorn.server:_serve:113 | Finished server process [18750]
+2026-12-27 17:39:32.112 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:32.112 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:32.113 | INFO     | uvicorn.server:_serve:113 | Finished server process [18751]
+2026-12-27 17:39:32.378 | INFO     | uvicorn.server:_serve:103 | Started server process [18764]
+2026-12-27 17:39:32.378 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:32.379 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:32.479 | INFO     | uvicorn.server:_serve:103 | Started server process [18765]
+2026-12-27 17:39:32.479 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:32.480 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:32.535 | INFO     | uvicorn.server:_serve:103 | Started server process [18768]
+2026-12-27 17:39:32.535 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:32.536 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:32.698 | INFO     | uvicorn.server:_serve:103 | Started server process [18766]
+2026-12-27 17:39:32.698 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:32.698 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:32.721 | INFO     | uvicorn.server:_serve:103 | Started server process [18767]
+2026-12-27 17:39:32.721 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:32.722 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:40.961 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:40.961 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:40.983 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:41.011 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:41.017 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:41.062 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:41.062 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:41.062 | INFO     | uvicorn.server:_serve:113 | Finished server process [18765]
+2026-12-27 17:39:41.063 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:41.063 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:41.063 | INFO     | uvicorn.server:_serve:113 | Finished server process [18764]
+2026-12-27 17:39:41.084 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:41.084 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:41.085 | INFO     | uvicorn.server:_serve:113 | Finished server process [18766]
+2026-12-27 17:39:41.112 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:41.113 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:41.113 | INFO     | uvicorn.server:_serve:113 | Finished server process [18767]
+2026-12-27 17:39:41.118 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:41.119 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:41.119 | INFO     | uvicorn.server:_serve:113 | Finished server process [18768]
+2026-12-27 17:39:41.322 | INFO     | uvicorn.server:_serve:103 | Started server process [18796]
+2026-12-27 17:39:41.322 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:41.323 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:41.443 | INFO     | uvicorn.server:_serve:103 | Started server process [18795]
+2026-12-27 17:39:41.443 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:41.444 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:41.508 | INFO     | uvicorn.server:_serve:103 | Started server process [18799]
+2026-12-27 17:39:41.508 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:41.508 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:41.673 | INFO     | uvicorn.server:_serve:103 | Started server process [18797]
+2026-12-27 17:39:41.674 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:41.674 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:41.700 | INFO     | uvicorn.server:_serve:103 | Started server process [18798]
+2026-12-27 17:39:41.701 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:41.701 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:53.363 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:53.391 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:53.418 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:53.424 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:53.440 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:53.465 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:53.465 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:53.465 | INFO     | uvicorn.server:_serve:113 | Finished server process [18795]
+2026-12-27 17:39:53.493 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:53.493 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:53.493 | INFO     | uvicorn.server:_serve:113 | Finished server process [18797]
+2026-12-27 17:39:53.519 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:53.520 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:53.520 | INFO     | uvicorn.server:_serve:113 | Finished server process [18798]
+2026-12-27 17:39:53.525 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:53.526 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:53.526 | INFO     | uvicorn.server:_serve:113 | Finished server process [18799]
+2026-12-27 17:39:53.542 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:53.542 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:53.542 | INFO     | uvicorn.server:_serve:113 | Finished server process [18796]
+2026-12-27 17:39:53.802 | INFO     | uvicorn.server:_serve:103 | Started server process [18844]
+2026-12-27 17:39:53.802 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:53.803 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:53.827 | INFO     | uvicorn.server:_serve:103 | Started server process [18840]
+2026-12-27 17:39:53.827 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:53.828 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:53.920 | INFO     | uvicorn.server:_serve:103 | Started server process [18843]
+2026-12-27 17:39:53.920 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:53.920 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:54.069 | INFO     | uvicorn.server:_serve:103 | Started server process [18841]
+2026-12-27 17:39:54.069 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:54.070 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:54.095 | INFO     | uvicorn.server:_serve:103 | Started server process [18842]
+2026-12-27 17:39:54.095 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:54.095 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:55.521 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:55.546 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:55.584 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:55.608 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:55.622 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:55.623 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:55.623 | INFO     | uvicorn.server:_serve:113 | Finished server process [18844]
+2026-12-27 17:39:55.637 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:55.648 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:55.648 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:55.648 | INFO     | uvicorn.server:_serve:113 | Finished server process [18840]
+2026-12-27 17:39:55.685 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:55.685 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:55.686 | INFO     | uvicorn.server:_serve:113 | Finished server process [18841]
+2026-12-27 17:39:55.709 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:55.710 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:55.710 | INFO     | uvicorn.server:_serve:113 | Finished server process [18842]
+2026-12-27 17:39:55.738 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:55.739 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:55.739 | INFO     | uvicorn.server:_serve:113 | Finished server process [18843]
+2026-12-27 17:39:55.868 | INFO     | uvicorn.server:_serve:103 | Started server process [18866]
+2026-12-27 17:39:55.868 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:55.869 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:56.002 | INFO     | uvicorn.server:_serve:103 | Started server process [18867]
+2026-12-27 17:39:56.002 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:56.002 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:56.091 | INFO     | uvicorn.server:_serve:103 | Started server process [18870]
+2026-12-27 17:39:56.091 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:56.091 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:56.233 | INFO     | uvicorn.server:_serve:103 | Started server process [18868]
+2026-12-27 17:39:56.233 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:56.233 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:56.259 | INFO     | uvicorn.server:_serve:103 | Started server process [18869]
+2026-12-27 17:39:56.259 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:56.259 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:58.109 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:58.124 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:58.154 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:58.179 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:58.193 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 17:39:58.211 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:58.211 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:58.211 | INFO     | uvicorn.server:_serve:113 | Finished server process [18870]
+2026-12-27 17:39:58.225 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:58.225 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:58.225 | INFO     | uvicorn.server:_serve:113 | Finished server process [18867]
+2026-12-27 17:39:58.254 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:58.255 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:58.255 | INFO     | uvicorn.server:_serve:113 | Finished server process [18868]
+2026-12-27 17:39:58.280 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:58.281 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:58.281 | INFO     | uvicorn.server:_serve:113 | Finished server process [18869]
+2026-12-27 17:39:58.294 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 17:39:58.294 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 17:39:58.294 | INFO     | uvicorn.server:_serve:113 | Finished server process [18866]
+2026-12-27 17:39:58.605 | INFO     | uvicorn.server:_serve:103 | Started server process [18875]
+2026-12-27 17:39:58.606 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:58.606 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:58.611 | INFO     | uvicorn.server:_serve:103 | Started server process [18879]
+2026-12-27 17:39:58.611 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:58.611 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:58.639 | INFO     | uvicorn.server:_serve:103 | Started server process [18876]
+2026-12-27 17:39:58.640 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:58.640 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:58.850 | INFO     | uvicorn.server:_serve:103 | Started server process [18877]
+2026-12-27 17:39:58.851 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:58.851 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:39:58.869 | INFO     | uvicorn.server:_serve:103 | Started server process [18878]
+2026-12-27 17:39:58.869 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 17:39:58.869 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 17:40:01.320 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:58977 - "GET /docs HTTP/1.1" 200
+2026-12-27 17:40:01.388 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:58977 - "GET /openapi.json HTTP/1.1" 200
+2026-12-27 17:40:06.112 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:58977 - "GET /users?offset=0&limit=50 HTTP/1.1" 200
+2026-12-27 17:40:12.680 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:58978 - "GET /users?offset=0&limit=50&search_query=rajastahn HTTP/1.1" 200
+2026-12-27 17:40:19.932 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:58984 - "GET /users?offset=0&limit=50 HTTP/1.1" 200
+2026-12-27 17:41:49.554 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:59368 - "GET /users?offset=0&limit=50&search_query=string HTTP/1.1" 200
+2026-12-27 17:41:53.794 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:59368 - "GET /users?offset=0&limit=50&search_query=asdfastring HTTP/1.1" 200
+2026-12-27 20:02:55.880 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:02:55.913 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:02:55.959 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:02:55.981 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:02:55.983 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:02:55.983 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:02:55.983 | INFO     | uvicorn.server:_serve:113 | Finished server process [18878]
+2026-12-27 20:02:56.003 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:02:56.015 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:02:56.016 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:02:56.016 | INFO     | uvicorn.server:_serve:113 | Finished server process [18875]
+2026-12-27 20:02:56.061 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:02:56.062 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:02:56.062 | INFO     | uvicorn.server:_serve:113 | Finished server process [18879]
+2026-12-27 20:02:56.082 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:02:56.083 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:02:56.083 | INFO     | uvicorn.server:_serve:113 | Finished server process [18876]
+2026-12-27 20:02:56.105 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:02:56.106 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:02:56.106 | INFO     | uvicorn.server:_serve:113 | Finished server process [18877]
+2026-12-27 20:02:56.706 | INFO     | uvicorn.server:_serve:103 | Started server process [24470]
+2026-12-27 20:02:56.706 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:02:56.707 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:02:57.009 | INFO     | uvicorn.server:_serve:103 | Started server process [24471]
+2026-12-27 20:02:57.009 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:02:57.010 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:02:57.019 | INFO     | uvicorn.server:_serve:103 | Started server process [24469]
+2026-12-27 20:02:57.020 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:02:57.021 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:02:57.508 | INFO     | uvicorn.server:_serve:103 | Started server process [24473]
+2026-12-27 20:02:57.509 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:02:57.509 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:02:57.510 | INFO     | uvicorn.server:_serve:103 | Started server process [24468]
+2026-12-27 20:02:57.510 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:02:57.510 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:03:19.442 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:03:19.526 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:03:19.526 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:03:19.532 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:03:19.542 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:03:19.544 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:03:19.544 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:03:19.544 | INFO     | uvicorn.server:_serve:113 | Finished server process [24469]
+2026-12-27 20:03:19.627 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:03:19.627 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:03:19.627 | INFO     | uvicorn.server:_serve:113 | Finished server process [24468]
+2026-12-27 20:03:19.627 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:03:19.628 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:03:19.628 | INFO     | uvicorn.server:_serve:113 | Finished server process [24473]
+2026-12-27 20:03:19.633 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:03:19.633 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:03:19.634 | INFO     | uvicorn.server:_serve:113 | Finished server process [24470]
+2026-12-27 20:03:19.644 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:03:19.644 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:03:19.644 | INFO     | uvicorn.server:_serve:113 | Finished server process [24471]
+2026-12-27 20:03:20.159 | INFO     | uvicorn.server:_serve:103 | Started server process [24591]
+2026-12-27 20:03:20.159 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:03:20.160 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:03:20.273 | INFO     | uvicorn.server:_serve:103 | Started server process [24588]
+2026-12-27 20:03:20.274 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:03:20.274 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:03:20.384 | INFO     | uvicorn.server:_serve:103 | Started server process [24592]
+2026-12-27 20:03:20.384 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:03:20.384 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:03:20.788 | INFO     | uvicorn.server:_serve:103 | Started server process [24590]
+2026-12-27 20:03:20.788 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:03:20.789 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:03:20.798 | INFO     | uvicorn.server:_serve:103 | Started server process [24589]
+2026-12-27 20:03:20.799 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:03:20.799 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:03:46.017 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:03:46.034 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:03:46.039 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:03:46.041 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:03:46.046 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:03:46.119 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:03:46.119 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:03:46.119 | INFO     | uvicorn.server:_serve:113 | Finished server process [24591]
+2026-12-27 20:03:46.136 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:03:46.136 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:03:46.136 | INFO     | uvicorn.server:_serve:113 | Finished server process [24588]
+2026-12-27 20:03:46.140 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:03:46.140 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:03:46.141 | INFO     | uvicorn.server:_serve:113 | Finished server process [24592]
+2026-12-27 20:03:46.142 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:03:46.142 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:03:46.143 | INFO     | uvicorn.server:_serve:113 | Finished server process [24590]
+2026-12-27 20:03:46.148 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:03:46.148 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:03:46.148 | INFO     | uvicorn.server:_serve:113 | Finished server process [24589]
+2026-12-27 20:03:46.674 | INFO     | uvicorn.server:_serve:103 | Started server process [24654]
+2026-12-27 20:03:46.675 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:03:46.675 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:03:46.943 | INFO     | uvicorn.server:_serve:103 | Started server process [24656]
+2026-12-27 20:03:46.943 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:03:46.944 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:03:46.947 | INFO     | uvicorn.server:_serve:103 | Started server process [24655]
+2026-12-27 20:03:46.948 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:03:46.948 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:03:47.390 | INFO     | uvicorn.server:_serve:103 | Started server process [24657]
+2026-12-27 20:03:47.391 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:03:47.391 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:03:47.424 | INFO     | uvicorn.server:_serve:103 | Started server process [24658]
+2026-12-27 20:03:47.425 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:03:47.425 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:06.337 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:06.339 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:06.372 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:06.379 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:06.417 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:06.439 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:06.439 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:06.439 | INFO     | uvicorn.server:_serve:113 | Finished server process [24656]
+2026-12-27 20:04:06.441 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:06.441 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:06.441 | INFO     | uvicorn.server:_serve:113 | Finished server process [24655]
+2026-12-27 20:04:06.474 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:06.474 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:06.474 | INFO     | uvicorn.server:_serve:113 | Finished server process [24654]
+2026-12-27 20:04:06.480 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:06.480 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:06.481 | INFO     | uvicorn.server:_serve:113 | Finished server process [24657]
+2026-12-27 20:04:06.520 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:06.536 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:06.537 | INFO     | uvicorn.server:_serve:113 | Finished server process [24658]
+2026-12-27 20:04:07.006 | INFO     | uvicorn.server:_serve:103 | Started server process [24707]
+2026-12-27 20:04:07.007 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:07.007 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:07.178 | INFO     | uvicorn.server:_serve:103 | Started server process [24705]
+2026-12-27 20:04:07.178 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:07.179 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:07.187 | INFO     | uvicorn.server:_serve:103 | Started server process [24706]
+2026-12-27 20:04:07.187 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:07.188 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:07.612 | INFO     | uvicorn.server:_serve:103 | Started server process [24708]
+2026-12-27 20:04:07.613 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:07.613 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:41.439 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:41.442 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:41.456 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:41.527 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:41.541 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:41.541 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:41.541 | INFO     | uvicorn.server:_serve:113 | Finished server process [24706]
+2026-12-27 20:04:41.543 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:41.544 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:41.544 | INFO     | uvicorn.server:_serve:113 | Finished server process [24708]
+2026-12-27 20:04:41.557 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:41.557 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:41.558 | INFO     | uvicorn.server:_serve:113 | Finished server process [24707]
+2026-12-27 20:04:41.629 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:41.629 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:41.629 | INFO     | uvicorn.server:_serve:113 | Finished server process [24705]
+2026-12-27 20:04:42.095 | INFO     | uvicorn.server:_serve:103 | Started server process [24783]
+2026-12-27 20:04:42.095 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:42.096 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:42.282 | INFO     | uvicorn.server:_serve:103 | Started server process [24781]
+2026-12-27 20:04:42.283 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:42.283 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:42.389 | INFO     | uvicorn.server:_serve:103 | Started server process [24784]
+2026-12-27 20:04:42.389 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:42.390 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:42.518 | INFO     | uvicorn.server:_serve:103 | Started server process [24780]
+2026-12-27 20:04:42.518 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:42.519 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:42.680 | INFO     | uvicorn.server:_serve:103 | Started server process [24782]
+2026-12-27 20:04:42.680 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:42.680 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:48.335 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:48.350 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:48.362 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:48.377 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:48.437 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:48.437 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:48.437 | INFO     | uvicorn.server:_serve:113 | Finished server process [24782]
+2026-12-27 20:04:48.445 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:48.451 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:48.452 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:48.452 | INFO     | uvicorn.server:_serve:113 | Finished server process [24784]
+2026-12-27 20:04:48.463 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:48.463 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:48.464 | INFO     | uvicorn.server:_serve:113 | Finished server process [24783]
+2026-12-27 20:04:48.479 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:48.479 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:48.479 | INFO     | uvicorn.server:_serve:113 | Finished server process [24780]
+2026-12-27 20:04:48.546 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:48.547 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:48.547 | INFO     | uvicorn.server:_serve:113 | Finished server process [24781]
+2026-12-27 20:04:48.996 | INFO     | uvicorn.server:_serve:103 | Started server process [24810]
+2026-12-27 20:04:48.996 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:48.997 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:49.275 | INFO     | uvicorn.server:_serve:103 | Started server process [24809]
+2026-12-27 20:04:49.275 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:49.276 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:49.402 | INFO     | uvicorn.server:_serve:103 | Started server process [24812]
+2026-12-27 20:04:49.403 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:49.404 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:49.669 | INFO     | uvicorn.server:_serve:103 | Started server process [24808]
+2026-12-27 20:04:49.670 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:49.671 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:49.733 | INFO     | uvicorn.server:_serve:103 | Started server process [24811]
+2026-12-27 20:04:49.733 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:49.734 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:56.238 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:56.244 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:56.271 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:56.272 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:56.303 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:04:56.339 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:56.339 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:56.339 | INFO     | uvicorn.server:_serve:113 | Finished server process [24808]
+2026-12-27 20:04:56.345 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:56.345 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:56.345 | INFO     | uvicorn.server:_serve:113 | Finished server process [24809]
+2026-12-27 20:04:56.373 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:56.373 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:56.373 | INFO     | uvicorn.server:_serve:113 | Finished server process [24812]
+2026-12-27 20:04:56.374 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:56.374 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:56.374 | INFO     | uvicorn.server:_serve:113 | Finished server process [24810]
+2026-12-27 20:04:56.404 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:04:56.405 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:04:56.405 | INFO     | uvicorn.server:_serve:113 | Finished server process [24811]
+2026-12-27 20:04:56.998 | INFO     | uvicorn.server:_serve:103 | Started server process [24846]
+2026-12-27 20:04:56.998 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:56.999 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:57.282 | INFO     | uvicorn.server:_serve:103 | Started server process [24845]
+2026-12-27 20:04:57.283 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:57.283 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:57.303 | INFO     | uvicorn.server:_serve:103 | Started server process [24847]
+2026-12-27 20:04:57.303 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:57.304 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:57.683 | INFO     | uvicorn.server:_serve:103 | Started server process [24844]
+2026-12-27 20:04:57.683 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:57.684 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:04:57.750 | INFO     | uvicorn.server:_serve:103 | Started server process [24848]
+2026-12-27 20:04:57.750 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:04:57.750 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:00.479 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:00.512 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:00.516 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:00.534 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:00.540 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:00.581 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:00.581 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:00.581 | INFO     | uvicorn.server:_serve:113 | Finished server process [24848]
+2026-12-27 20:05:00.613 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:00.614 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:00.614 | INFO     | uvicorn.server:_serve:113 | Finished server process [24844]
+2026-12-27 20:05:00.617 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:00.618 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:00.618 | INFO     | uvicorn.server:_serve:113 | Finished server process [24845]
+2026-12-27 20:05:00.635 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:00.636 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:00.636 | INFO     | uvicorn.server:_serve:113 | Finished server process [24846]
+2026-12-27 20:05:00.641 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:00.642 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:00.642 | INFO     | uvicorn.server:_serve:113 | Finished server process [24847]
+2026-12-27 20:05:01.060 | INFO     | uvicorn.server:_serve:103 | Started server process [24864]
+2026-12-27 20:05:01.060 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:01.061 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:01.212 | INFO     | uvicorn.server:_serve:103 | Started server process [24863]
+2026-12-27 20:05:01.212 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:01.213 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:01.236 | INFO     | uvicorn.server:_serve:103 | Started server process [24865]
+2026-12-27 20:05:01.236 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:01.237 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:01.595 | INFO     | uvicorn.server:_serve:103 | Started server process [24861]
+2026-12-27 20:05:01.595 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:01.596 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:01.614 | INFO     | uvicorn.server:_serve:103 | Started server process [24862]
+2026-12-27 20:05:01.615 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:01.615 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:20.252 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:20.288 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:20.299 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:20.302 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:20.329 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:20.354 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:20.354 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:20.354 | INFO     | uvicorn.server:_serve:113 | Finished server process [24864]
+2026-12-27 20:05:20.390 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:20.390 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:20.390 | INFO     | uvicorn.server:_serve:113 | Finished server process [24861]
+2026-12-27 20:05:20.401 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:20.401 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:20.402 | INFO     | uvicorn.server:_serve:113 | Finished server process [24862]
+2026-12-27 20:05:20.403 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:20.404 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:20.404 | INFO     | uvicorn.server:_serve:113 | Finished server process [24863]
+2026-12-27 20:05:20.431 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:20.431 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:20.431 | INFO     | uvicorn.server:_serve:113 | Finished server process [24865]
+2026-12-27 20:05:20.888 | INFO     | uvicorn.server:_serve:103 | Started server process [24922]
+2026-12-27 20:05:20.889 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:20.889 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:21.134 | INFO     | uvicorn.server:_serve:103 | Started server process [24925]
+2026-12-27 20:05:21.135 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:21.136 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:21.167 | INFO     | uvicorn.server:_serve:103 | Started server process [24926]
+2026-12-27 20:05:21.167 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:21.168 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:21.514 | INFO     | uvicorn.server:_serve:103 | Started server process [24924]
+2026-12-27 20:05:21.514 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:21.515 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:21.517 | INFO     | uvicorn.server:_serve:103 | Started server process [24923]
+2026-12-27 20:05:21.518 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:21.518 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:35.435 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:35.452 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:35.453 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:35.485 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:35.514 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:35.537 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:35.537 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:35.537 | INFO     | uvicorn.server:_serve:113 | Finished server process [24922]
+2026-12-27 20:05:35.552 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:35.552 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:35.553 | INFO     | uvicorn.server:_serve:113 | Finished server process [24923]
+2026-12-27 20:05:35.555 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:35.555 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:35.555 | INFO     | uvicorn.server:_serve:113 | Finished server process [24924]
+2026-12-27 20:05:35.587 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:35.587 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:35.587 | INFO     | uvicorn.server:_serve:113 | Finished server process [24925]
+2026-12-27 20:05:35.615 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:35.615 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:35.616 | INFO     | uvicorn.server:_serve:113 | Finished server process [24926]
+2026-12-27 20:05:36.099 | INFO     | uvicorn.server:_serve:103 | Started server process [24994]
+2026-12-27 20:05:36.099 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:36.100 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:36.389 | INFO     | uvicorn.server:_serve:103 | Started server process [24997]
+2026-12-27 20:05:36.390 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:36.390 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:36.420 | INFO     | uvicorn.server:_serve:103 | Started server process [24998]
+2026-12-27 20:05:36.420 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:36.421 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:36.761 | INFO     | uvicorn.server:_serve:103 | Started server process [24996]
+2026-12-27 20:05:36.761 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:36.761 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:36.775 | INFO     | uvicorn.server:_serve:103 | Started server process [24995]
+2026-12-27 20:05:36.776 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:36.776 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:38.323 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:38.341 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:38.377 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:38.392 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:38.412 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:05:38.425 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:38.425 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:38.425 | INFO     | uvicorn.server:_serve:113 | Finished server process [24994]
+2026-12-27 20:05:38.442 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:38.442 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:38.443 | INFO     | uvicorn.server:_serve:113 | Finished server process [24998]
+2026-12-27 20:05:38.479 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:38.479 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:38.479 | INFO     | uvicorn.server:_serve:113 | Finished server process [24996]
+2026-12-27 20:05:38.493 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:38.493 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:38.494 | INFO     | uvicorn.server:_serve:113 | Finished server process [24995]
+2026-12-27 20:05:38.513 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:05:38.514 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:05:38.514 | INFO     | uvicorn.server:_serve:113 | Finished server process [24997]
+2026-12-27 20:05:38.941 | INFO     | uvicorn.server:_serve:103 | Started server process [25012]
+2026-12-27 20:05:38.941 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:38.942 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:39.183 | INFO     | uvicorn.server:_serve:103 | Started server process [25013]
+2026-12-27 20:05:39.184 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:39.184 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:39.261 | INFO     | uvicorn.server:_serve:103 | Started server process [25016]
+2026-12-27 20:05:39.262 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:39.262 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:39.620 | INFO     | uvicorn.server:_serve:103 | Started server process [25014]
+2026-12-27 20:05:39.620 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:39.621 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:05:39.647 | INFO     | uvicorn.server:_serve:103 | Started server process [25015]
+2026-12-27 20:05:39.647 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:05:39.648 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:08.462 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:08.476 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:08.513 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:08.544 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:08.550 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:08.566 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:08.566 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:08.566 | INFO     | uvicorn.server:_serve:113 | Finished server process [25016]
+2026-12-27 20:06:08.577 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:08.578 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:08.578 | INFO     | uvicorn.server:_serve:113 | Finished server process [25013]
+2026-12-27 20:06:08.615 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:08.615 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:08.616 | INFO     | uvicorn.server:_serve:113 | Finished server process [25014]
+2026-12-27 20:06:08.646 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:08.646 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:08.646 | INFO     | uvicorn.server:_serve:113 | Finished server process [25012]
+2026-12-27 20:06:08.652 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:08.652 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:08.652 | INFO     | uvicorn.server:_serve:113 | Finished server process [25015]
+2026-12-27 20:06:09.192 | INFO     | uvicorn.server:_serve:103 | Started server process [25088]
+2026-12-27 20:06:09.192 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:09.193 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:09.323 | INFO     | uvicorn.server:_serve:103 | Started server process [25085]
+2026-12-27 20:06:09.323 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:09.324 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:09.328 | INFO     | uvicorn.server:_serve:103 | Started server process [25086]
+2026-12-27 20:06:09.329 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:09.329 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:09.741 | INFO     | uvicorn.server:_serve:103 | Started server process [25087]
+2026-12-27 20:06:09.742 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:09.742 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:09.790 | INFO     | uvicorn.server:_serve:103 | Started server process [25089]
+2026-12-27 20:06:09.790 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:09.790 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:33.026 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:33.029 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:33.056 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:33.056 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:33.075 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:33.128 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:33.128 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:33.128 | INFO     | uvicorn.server:_serve:113 | Finished server process [25089]
+2026-12-27 20:06:33.131 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:33.131 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:33.131 | INFO     | uvicorn.server:_serve:113 | Finished server process [25088]
+2026-12-27 20:06:33.158 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:33.158 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:33.158 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:33.158 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:33.158 | INFO     | uvicorn.server:_serve:113 | Finished server process [25086]
+2026-12-27 20:06:33.158 | INFO     | uvicorn.server:_serve:113 | Finished server process [25085]
+2026-12-27 20:06:33.176 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:33.177 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:33.177 | INFO     | uvicorn.server:_serve:113 | Finished server process [25087]
+2026-12-27 20:06:33.544 | INFO     | uvicorn.server:_serve:103 | Started server process [25260]
+2026-12-27 20:06:33.544 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:33.545 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:33.737 | INFO     | uvicorn.server:_serve:103 | Started server process [25261]
+2026-12-27 20:06:33.737 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:33.738 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:33.743 | INFO     | uvicorn.server:_serve:103 | Started server process [25262]
+2026-12-27 20:06:33.743 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:33.744 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:34.078 | INFO     | uvicorn.server:_serve:103 | Started server process [25259]
+2026-12-27 20:06:34.078 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:34.078 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:34.092 | INFO     | uvicorn.server:_serve:103 | Started server process [25263]
+2026-12-27 20:06:34.092 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:34.092 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:47.416 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:47.479 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:47.480 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:47.482 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:47.518 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:47.518 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:47.518 | INFO     | uvicorn.server:_serve:113 | Finished server process [25259]
+2026-12-27 20:06:47.523 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:06:47.580 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:47.581 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:47.581 | INFO     | uvicorn.server:_serve:113 | Finished server process [25262]
+2026-12-27 20:06:47.582 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:47.582 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:47.582 | INFO     | uvicorn.server:_serve:113 | Finished server process [25260]
+2026-12-27 20:06:47.583 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:47.583 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:47.584 | INFO     | uvicorn.server:_serve:113 | Finished server process [25261]
+2026-12-27 20:06:47.624 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:06:47.625 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:06:47.625 | INFO     | uvicorn.server:_serve:113 | Finished server process [25263]
+2026-12-27 20:06:48.112 | INFO     | uvicorn.server:_serve:103 | Started server process [25403]
+2026-12-27 20:06:48.112 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:48.113 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:48.329 | INFO     | uvicorn.server:_serve:103 | Started server process [25404]
+2026-12-27 20:06:48.330 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:48.330 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:48.336 | INFO     | uvicorn.server:_serve:103 | Started server process [25402]
+2026-12-27 20:06:48.336 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:48.337 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:48.665 | INFO     | uvicorn.server:_serve:103 | Started server process [25401]
+2026-12-27 20:06:48.666 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:48.666 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:06:48.748 | INFO     | uvicorn.server:_serve:103 | Started server process [25405]
+2026-12-27 20:06:48.748 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:06:48.748 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:06.951 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:07.005 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:07.023 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:07.025 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:07.032 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:07.053 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:07.053 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:07.053 | INFO     | uvicorn.server:_serve:113 | Finished server process [25401]
+2026-12-27 20:07:07.106 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:07.107 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:07.107 | INFO     | uvicorn.server:_serve:113 | Finished server process [25403]
+2026-12-27 20:07:07.124 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:07.125 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:07.125 | INFO     | uvicorn.server:_serve:113 | Finished server process [25404]
+2026-12-27 20:07:07.126 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:07.127 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:07.127 | INFO     | uvicorn.server:_serve:113 | Finished server process [25402]
+2026-12-27 20:07:07.133 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:07.133 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:07.133 | INFO     | uvicorn.server:_serve:113 | Finished server process [25405]
+2026-12-27 20:07:07.542 | INFO     | uvicorn.server:_serve:103 | Started server process [25479]
+2026-12-27 20:07:07.542 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:07.543 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:07.723 | INFO     | uvicorn.server:_serve:103 | Started server process [25480]
+2026-12-27 20:07:07.724 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:07.724 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:07.729 | INFO     | uvicorn.server:_serve:103 | Started server process [25481]
+2026-12-27 20:07:07.729 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:07.730 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:08.031 | INFO     | uvicorn.server:_serve:103 | Started server process [25478]
+2026-12-27 20:07:08.031 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:08.032 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:08.099 | INFO     | uvicorn.server:_serve:103 | Started server process [25482]
+2026-12-27 20:07:08.099 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:08.099 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:10.124 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:10.150 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:10.154 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:10.154 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:10.171 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:10.226 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:10.226 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:10.226 | INFO     | uvicorn.server:_serve:113 | Finished server process [25482]
+2026-12-27 20:07:10.251 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:10.251 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:10.252 | INFO     | uvicorn.server:_serve:113 | Finished server process [25480]
+2026-12-27 20:07:10.256 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:10.256 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:10.256 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:10.256 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:10.256 | INFO     | uvicorn.server:_serve:113 | Finished server process [25481]
+2026-12-27 20:07:10.256 | INFO     | uvicorn.server:_serve:113 | Finished server process [25478]
+2026-12-27 20:07:10.272 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:10.272 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:10.273 | INFO     | uvicorn.server:_serve:113 | Finished server process [25479]
+2026-12-27 20:07:10.786 | INFO     | uvicorn.server:_serve:103 | Started server process [25494]
+2026-12-27 20:07:10.786 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:10.787 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:10.979 | INFO     | uvicorn.server:_serve:103 | Started server process [25491]
+2026-12-27 20:07:10.980 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:10.981 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:10.987 | INFO     | uvicorn.server:_serve:103 | Started server process [25492]
+2026-12-27 20:07:10.987 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:10.988 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:11.330 | INFO     | uvicorn.server:_serve:103 | Started server process [25490]
+2026-12-27 20:07:11.330 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:11.331 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:11.373 | INFO     | uvicorn.server:_serve:103 | Started server process [25493]
+2026-12-27 20:07:11.373 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:11.374 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:26.642 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:26.646 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:26.648 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:26.683 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:26.728 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:07:26.743 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:26.743 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:26.743 | INFO     | uvicorn.server:_serve:113 | Finished server process [25494]
+2026-12-27 20:07:26.748 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:26.748 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:26.748 | INFO     | uvicorn.server:_serve:113 | Finished server process [25492]
+2026-12-27 20:07:26.750 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:26.750 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:26.750 | INFO     | uvicorn.server:_serve:113 | Finished server process [25491]
+2026-12-27 20:07:26.784 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:26.785 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:26.785 | INFO     | uvicorn.server:_serve:113 | Finished server process [25490]
+2026-12-27 20:07:26.830 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:07:26.830 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:07:26.830 | INFO     | uvicorn.server:_serve:113 | Finished server process [25493]
+2026-12-27 20:07:27.268 | INFO     | uvicorn.server:_serve:103 | Started server process [25537]
+2026-12-27 20:07:27.269 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:27.269 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:27.489 | INFO     | uvicorn.server:_serve:103 | Started server process [25539]
+2026-12-27 20:07:27.489 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:27.490 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:27.502 | INFO     | uvicorn.server:_serve:103 | Started server process [25538]
+2026-12-27 20:07:27.502 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:27.503 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:27.908 | INFO     | uvicorn.server:_serve:103 | Started server process [25540]
+2026-12-27 20:07:27.908 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:27.909 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:07:27.961 | INFO     | uvicorn.server:_serve:103 | Started server process [25541]
+2026-12-27 20:07:27.961 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:07:27.961 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:08:01.224 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:08:01.225 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:08:01.231 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:08:01.301 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:08:01.326 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:08:01.326 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:08:01.326 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:08:01.326 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:08:01.326 | INFO     | uvicorn.server:_serve:113 | Finished server process [25538]
+2026-12-27 20:08:01.326 | INFO     | uvicorn.server:_serve:113 | Finished server process [25539]
+2026-12-27 20:08:01.327 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:08:01.332 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:08:01.333 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:08:01.333 | INFO     | uvicorn.server:_serve:113 | Finished server process [25540]
+2026-12-27 20:08:01.402 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:08:01.403 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:08:01.403 | INFO     | uvicorn.server:_serve:113 | Finished server process [25541]
+2026-12-27 20:08:01.429 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:08:01.429 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:08:01.429 | INFO     | uvicorn.server:_serve:113 | Finished server process [25537]
+2026-12-27 20:08:01.994 | INFO     | uvicorn.server:_serve:103 | Started server process [25627]
+2026-12-27 20:08:01.994 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:08:01.995 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:08:02.106 | INFO     | uvicorn.server:_serve:103 | Started server process [25623]
+2026-12-27 20:08:02.106 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:08:02.107 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:08:02.111 | INFO     | uvicorn.server:_serve:103 | Started server process [25624]
+2026-12-27 20:08:02.111 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:08:02.112 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:08:02.473 | INFO     | uvicorn.server:_serve:103 | Started server process [25625]
+2026-12-27 20:08:02.473 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:08:02.474 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:08:02.551 | INFO     | uvicorn.server:_serve:103 | Started server process [25626]
+2026-12-27 20:08:02.551 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:08:02.552 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:09:10.909 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:09:11.010 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:09:11.010 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:09:11.010 | INFO     | uvicorn.server:_serve:113 | Finished server process [25627]
+2026-12-27 20:09:11.051 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:09:11.108 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:09:11.153 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:09:11.153 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:09:11.154 | INFO     | uvicorn.server:_serve:113 | Finished server process [25626]
+2026-12-27 20:09:11.166 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:09:11.209 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:09:11.209 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:09:11.210 | INFO     | uvicorn.server:_serve:113 | Finished server process [25624]
+2026-12-27 20:09:11.215 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:09:11.271 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:09:11.272 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:09:11.273 | INFO     | uvicorn.server:_serve:113 | Finished server process [25625]
+2026-12-27 20:09:11.317 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:09:11.317 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:09:11.317 | INFO     | uvicorn.server:_serve:113 | Finished server process [25623]
+2026-12-27 20:09:11.542 | INFO     | uvicorn.server:_serve:103 | Started server process [25786]
+2026-12-27 20:09:11.542 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:09:11.543 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:09:12.025 | INFO     | uvicorn.server:_serve:103 | Started server process [25788]
+2026-12-27 20:09:12.026 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:09:12.027 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:09:12.072 | INFO     | uvicorn.server:_serve:103 | Started server process [25790]
+2026-12-27 20:09:12.073 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:09:12.073 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:09:12.365 | INFO     | uvicorn.server:_serve:103 | Started server process [25787]
+2026-12-27 20:09:12.365 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:09:12.366 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:09:12.421 | INFO     | uvicorn.server:_serve:103 | Started server process [25789]
+2026-12-27 20:09:12.422 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:09:12.422 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:10:49.972 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:10:49.975 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:10:50.012 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:10:50.013 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:10:50.039 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:10:50.077 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:10:50.088 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:10:50.091 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:10:50.091 | INFO     | uvicorn.server:_serve:113 | Finished server process [25790]
+2026-12-27 20:10:50.091 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:10:50.092 | INFO     | uvicorn.server:_serve:113 | Finished server process [25787]
+2026-12-27 20:10:50.119 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:10:50.120 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:10:50.120 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:10:50.120 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:10:50.120 | INFO     | uvicorn.server:_serve:113 | Finished server process [25788]
+2026-12-27 20:10:50.120 | INFO     | uvicorn.server:_serve:113 | Finished server process [25789]
+2026-12-27 20:10:50.141 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:10:50.142 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:10:50.142 | INFO     | uvicorn.server:_serve:113 | Finished server process [25786]
+2026-12-27 20:10:50.789 | INFO     | uvicorn.server:_serve:103 | Started server process [27919]
+2026-12-27 20:10:50.789 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:10:50.790 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:10:51.030 | INFO     | uvicorn.server:_serve:103 | Started server process [27905]
+2026-12-27 20:10:51.030 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:10:51.031 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:10:51.041 | INFO     | uvicorn.server:_serve:103 | Started server process [27918]
+2026-12-27 20:10:51.041 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:10:51.042 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:10:51.384 | INFO     | uvicorn.server:_serve:103 | Started server process [27917]
+2026-12-27 20:10:51.384 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:10:51.385 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:10:51.391 | INFO     | uvicorn.server:_serve:103 | Started server process [27906]
+2026-12-27 20:10:51.392 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:10:51.392 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:11:49.724 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:61897 - "GET /docs HTTP/1.1" 200
+2026-12-27 20:11:49.801 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:61897 - "GET /openapi.json HTTP/1.1" 200
+2026-12-27 20:12:09.437 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 20:12:11.237 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 20:12:11.256 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 20:12:11.258 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:61899 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 20:12:24.675 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 20:12:26.004 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 20:12:26.008 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 20:12:26.010 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:61924 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 20:15:23.788 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 20:15:25.689 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 20:15:25.692 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 20:15:25.693 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:62232 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 20:15:48.115 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:15:48.117 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:15:48.136 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:15:48.150 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:15:48.152 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:15:48.216 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:15:48.216 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:15:48.216 | INFO     | uvicorn.server:_serve:113 | Finished server process [27918]
+2026-12-27 20:15:48.219 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:15:48.219 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:15:48.219 | INFO     | uvicorn.server:_serve:113 | Finished server process [27905]
+2026-12-27 20:15:48.237 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:15:48.238 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:15:48.238 | INFO     | uvicorn.server:_serve:113 | Finished server process [27917]
+2026-12-27 20:15:48.251 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:15:48.252 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:15:48.252 | INFO     | uvicorn.server:_serve:113 | Finished server process [27919]
+2026-12-27 20:15:48.253 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:15:48.254 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:15:48.254 | INFO     | uvicorn.server:_serve:113 | Finished server process [27906]
+2026-12-27 20:15:48.685 | INFO     | uvicorn.server:_serve:103 | Started server process [29903]
+2026-12-27 20:15:48.685 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:15:48.686 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:15:48.828 | INFO     | uvicorn.server:_serve:103 | Started server process [29901]
+2026-12-27 20:15:48.829 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:15:48.829 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:15:48.836 | INFO     | uvicorn.server:_serve:103 | Started server process [29900]
+2026-12-27 20:15:48.836 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:15:48.836 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:15:49.208 | INFO     | uvicorn.server:_serve:103 | Started server process [29902]
+2026-12-27 20:15:49.208 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:15:49.209 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:15:49.231 | INFO     | uvicorn.server:_serve:103 | Started server process [29904]
+2026-12-27 20:15:49.231 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:15:49.232 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:15:51.755 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 20:15:53.476 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 20:15:53.481 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 20:15:53.483 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:62310 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 20:21:39.342 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:39.352 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:39.353 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:39.372 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:39.372 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:39.443 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:39.444 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:39.444 | INFO     | uvicorn.server:_serve:113 | Finished server process [29902]
+2026-12-27 20:21:39.453 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:39.454 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:39.454 | INFO     | uvicorn.server:_serve:113 | Finished server process [29900]
+2026-12-27 20:21:39.455 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:39.455 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:39.456 | INFO     | uvicorn.server:_serve:113 | Finished server process [29904]
+2026-12-27 20:21:39.474 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:39.474 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:39.475 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:39.475 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:39.475 | INFO     | uvicorn.server:_serve:113 | Finished server process [29901]
+2026-12-27 20:21:39.475 | INFO     | uvicorn.server:_serve:113 | Finished server process [29903]
+2026-12-27 20:21:40.193 | INFO     | uvicorn.server:_serve:103 | Started server process [36692]
+2026-12-27 20:21:40.193 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:40.194 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:40.420 | INFO     | uvicorn.server:_serve:103 | Started server process [36693]
+2026-12-27 20:21:40.420 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:40.421 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:40.425 | INFO     | uvicorn.server:_serve:103 | Started server process [36680]
+2026-12-27 20:21:40.425 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:40.426 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:40.775 | INFO     | uvicorn.server:_serve:103 | Started server process [36669]
+2026-12-27 20:21:40.775 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:40.776 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:40.786 | INFO     | uvicorn.server:_serve:103 | Started server process [36681]
+2026-12-27 20:21:40.786 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:40.786 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:42.743 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:42.751 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:42.796 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:42.805 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:42.823 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:42.844 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:42.844 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:42.845 | INFO     | uvicorn.server:_serve:113 | Finished server process [36693]
+2026-12-27 20:21:42.852 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:42.852 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:42.853 | INFO     | uvicorn.server:_serve:113 | Finished server process [36680]
+2026-12-27 20:21:42.897 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:42.898 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:42.898 | INFO     | uvicorn.server:_serve:113 | Finished server process [36669]
+2026-12-27 20:21:42.907 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:42.907 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:42.907 | INFO     | uvicorn.server:_serve:113 | Finished server process [36681]
+2026-12-27 20:21:42.924 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:42.924 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:42.925 | INFO     | uvicorn.server:_serve:113 | Finished server process [36692]
+2026-12-27 20:21:43.638 | INFO     | uvicorn.server:_serve:103 | Started server process [37232]
+2026-12-27 20:21:43.638 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:43.639 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:43.812 | INFO     | uvicorn.server:_serve:103 | Started server process [37192]
+2026-12-27 20:21:43.812 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:43.813 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:43.828 | INFO     | uvicorn.server:_serve:103 | Started server process [37193]
+2026-12-27 20:21:43.828 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:43.829 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:44.234 | INFO     | uvicorn.server:_serve:103 | Started server process [37214]
+2026-12-27 20:21:44.235 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:44.237 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:44.258 | INFO     | uvicorn.server:_serve:103 | Started server process [37226]
+2026-12-27 20:21:44.258 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:44.259 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:51.334 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:51.391 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:51.408 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:51.408 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:51.421 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:51.435 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:51.436 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:51.436 | INFO     | uvicorn.server:_serve:113 | Finished server process [37226]
+2026-12-27 20:21:51.492 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:51.493 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:51.493 | INFO     | uvicorn.server:_serve:113 | Finished server process [37192]
+2026-12-27 20:21:51.509 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:51.509 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:51.510 | INFO     | uvicorn.server:_serve:113 | Finished server process [37193]
+2026-12-27 20:21:51.510 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:51.510 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:51.510 | INFO     | uvicorn.server:_serve:113 | Finished server process [37214]
+2026-12-27 20:21:51.523 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:51.523 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:51.523 | INFO     | uvicorn.server:_serve:113 | Finished server process [37232]
+2026-12-27 20:21:52.204 | INFO     | uvicorn.server:_serve:103 | Started server process [37648]
+2026-12-27 20:21:52.205 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:52.205 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:52.435 | INFO     | uvicorn.server:_serve:103 | Started server process [37630]
+2026-12-27 20:21:52.435 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:52.436 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:52.475 | INFO     | uvicorn.server:_serve:103 | Started server process [37641]
+2026-12-27 20:21:52.475 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:52.476 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:52.797 | INFO     | uvicorn.server:_serve:103 | Started server process [37599]
+2026-12-27 20:21:52.798 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:52.798 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:52.832 | INFO     | uvicorn.server:_serve:103 | Started server process [37642]
+2026-12-27 20:21:52.832 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:21:52.833 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:21:59.276 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:59.300 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:59.305 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:59.349 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:59.365 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:21:59.377 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:59.378 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:59.378 | INFO     | uvicorn.server:_serve:113 | Finished server process [37648]
+2026-12-27 20:21:59.401 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:59.402 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:59.402 | INFO     | uvicorn.server:_serve:113 | Finished server process [37642]
+2026-12-27 20:21:59.406 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:59.407 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:59.407 | INFO     | uvicorn.server:_serve:113 | Finished server process [37630]
+2026-12-27 20:21:59.450 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:59.451 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:59.451 | INFO     | uvicorn.server:_serve:113 | Finished server process [37641]
+2026-12-27 20:21:59.466 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:21:59.467 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:21:59.467 | INFO     | uvicorn.server:_serve:113 | Finished server process [37599]
+2026-12-27 20:22:00.336 | INFO     | uvicorn.server:_serve:103 | Started server process [38211]
+2026-12-27 20:22:00.337 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:22:00.338 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:22:00.593 | INFO     | uvicorn.server:_serve:103 | Started server process [38223]
+2026-12-27 20:22:00.594 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:22:00.594 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:22:00.655 | INFO     | uvicorn.server:_serve:103 | Started server process [38244]
+2026-12-27 20:22:00.655 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:22:00.656 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:22:01.025 | INFO     | uvicorn.server:_serve:103 | Started server process [38222]
+2026-12-27 20:22:01.026 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:22:01.026 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:22:01.079 | INFO     | uvicorn.server:_serve:103 | Started server process [38255]
+2026-12-27 20:22:01.079 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:22:01.080 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:22:51.322 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 20:22:53.273 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 20:22:53.287 | WARNING  | google.genai.types:_get_text:8860 | Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-27 20:22:53.288 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 20:22:55.259 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 20:22:55.265 | INFO     | google.genai.chats:send_message:353 | AFC remote call 2 is done.
+2026-12-27 20:22:55.268 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:63515 - "POST /chat-support HTTP/1.1" 200

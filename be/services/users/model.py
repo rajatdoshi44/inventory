@@ -1,5 +1,5 @@
 from fastapi import HTTPException, status
-from sqlalchemy import select
+from sqlalchemy import select, or_
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
@@ -41,8 +41,26 @@ def create_user(payload: UserCreate, db: Session) -> User:
     return _commit_user(db, user)
 
 
-def list_users(db: Session, offset: int, limit: int) -> list[User]:
-    statement = select(User).order_by(User.user_id).offset(offset).limit(limit)
+def list_users(
+    db: Session, offset: int, limit: int, search_query: str | None = None
+) -> list[User]:
+    if search_query:
+        statement = (
+            select(User)
+            .filter(
+                or_(
+                    User.user_email.ilike(f"%{search_query}%"),
+                    User.user_name.ilike(f"%{search_query}%"),
+                    User.mobile_number.ilike(f"%{search_query}%"),
+                    User.state.ilike(f"%{search_query}%"),
+                )
+            )
+            .order_by(User.user_id)
+            .offset(offset)
+            .limit(limit)
+        )
+    else:
+        statement = select(User).order_by(User.user_id).offset(offset).limit(limit)
     return list(db.scalars(statement).all())
 
 

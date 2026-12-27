@@ -47,3 +47,7 @@ class UserRead(BaseModel):
     user_status: str | None
     user_updated_at: datetime
     user_created_at: datetime
+
+class UsersListResponse(BaseModel):
+    users: list[UserRead]
+    total_count: int

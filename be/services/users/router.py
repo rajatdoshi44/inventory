@@ -35,10 +35,11 @@ def create_user_route(
 def list_users_route(
     offset: int = Query(default=0, ge=0),
     limit: int = Query(default=50, ge=1, le=100),
+    search_query: str | None = Query(default =None, description="Optional search query to filter users by name or  email."),
     db: Session = Depends(get_db),
 ) -> APIResponse[list[UserRead]]:
     return APIResponse[list[UserRead]](
-        data=list_users(db, offset, limit),
+        data=list_users(db, offset, limit, search_query),
         status=status.HTTP_200_OK,
         msg="Users retrieved successfully.",
     )

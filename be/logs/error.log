@@ -409,3 +409,21 @@ Traceback (most recent call last):
                      └ [TypeError("'coroutine' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
 
 ValueError: [TypeError("'coroutine' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+2026-12-27 12:26:25.095 | ERROR    | services.chat_support.model:get_company_details:82 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:26:47.224 | ERROR    | services.chat_support.model:get_company_details:82 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:26:48.596 | ERROR    | services.chat_support.model:get_company_details:82 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:27:02.830 | ERROR    | services.chat_support.model:get_company_details:82 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:27:47.681 | ERROR    | services.chat_support.model:get_company_details:82 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:28:00.962 | ERROR    | services.chat_support.model:get_company_details:82 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:28:17.481 | ERROR    | services.chat_support.model:get_company_details:82 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:38:52.974 | ERROR    | services.chat_support.model:get_company_details:82 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:39:34.655 | ERROR    | services.chat_support.model:get_company_details:83 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:41:15.878 | ERROR    | services.chat_support.model:get_company_details:83 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:44:57.356 | ERROR    | services.chat_support.model:get_company_details:82 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:45:01.190 | ERROR    | services.chat_support.model:get_company_details:82 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:47:50.978 | ERROR    | services.chat_support.model:get_company_details:83 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:48:53.459 | ERROR    | services.chat_support.model:get_company_details:83 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:51:28.492 | ERROR    | services.chat_support.model:get_company_details:83 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:52:19.526 | ERROR    | services.chat_support.model:get_company_details:83 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:53:16.941 | ERROR    | services.chat_support.model:get_company_details:83 | Error fetching company details: 'dict' object has no attribute 'page_number'
+2026-12-27 12:59:52.121 | ERROR    | services.chat_support.model:get_company_details:101 | Error fetching company details: 'dict' object has no attribute 'page_number'

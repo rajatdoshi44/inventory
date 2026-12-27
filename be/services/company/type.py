@@ -52,3 +52,4 @@ class CompaniesListResponse(BaseModel):
 class CompaniesListRequest(BaseModel):
     limit:int
     page_number: int
+    search_query: str

@@ -2,7 +2,7 @@ from shared.api.response import APIResponse
 from shared.db.company_model import Company
 from sqlalchemy.exc import IntegrityError
 from services.company.type import CompanyCreateResponse, CompaniesListResponse
-from sqlalchemy import func
+from sqlalchemy import func, or_
 
 def create_company_model(
     company_data, db
@@ -46,8 +46,9 @@ def get_companies_list_model(payload,db)->APIResponse[CompaniesListResponse | No
     try:
         page = payload.page_number
         page_size = payload.limit
+        search_query = payload.search_query
         offset = (page - 1) * page_size
-        base_query= db.query(Company)
+        base_query= db.query(Company).filter(or_(Company.company_name.ilike(f"%{search_query}%"), Company.company_description.ilike(f"%{search_query}%")))
         response = base_query.order_by(Company.company_id.asc()).offset(offset).limit(page_size).all()
         total_companies = base_query.with_entities(func.count(Company.company_id)).scalar()
         

@@ -9,7 +9,9 @@ from services.inventory.model import list_inventory_model
 from contextvars import ContextVar
 from services.chat_support.constant import system_instruction
 from shared.api.response import APIResponse
-from services.chat_support.type import ChatSupportResponse
+from services.chat_support.type import ChatSupportResponse,ChatSupportNoToolsResponse, ChatSupportInventoryResponse
+from services.company.model import get_companies_list_model
+from services.company.type import CompaniesListRequest
 
 logger = logging.getLogger(__name__)
 db_context: ContextVar = ContextVar("db_context")
@@ -21,7 +23,7 @@ def chat_support_model(payload, db):
         config = types.GenerateContentConfig(
             temperature=0.2,
             max_output_tokens=1024,
-            tools=[get_inventory_result],
+            tools=[get_inventory_result, get_company_details, no_tools_available],
             system_instruction=system_instruction,
             # अगर response.text खाली आए तो response_mime_type हटाकर देखें
             response_mime_type="application/json",
@@ -57,7 +59,19 @@ def chat_support_model(payload, db):
 
 
 
-def get_inventory_result(search_query: str):
+def get_inventory_result(search_query: str) -> APIResponse[ChatSupportInventoryResponse]:
+    """Search inventory for a product or related query.
+
+    The lookup returns at most one matching record and includes the total
+    number of matches in its response.
+
+    Args:
+        search_query: Product name or descriptive terms to search for.
+
+    Returns:
+        An API response containing inventory results, or the inventory
+        model's error response.
+    """
     db = db_context.get()
     payload: InventoryListRequest = InventoryListRequest(search_query=search_query, limit=1, page=1)
     response = list_inventory_model(payload, db)
@@ -68,4 +82,37 @@ def get_inventory_result(search_query: str):
         data = response.data
         result = ChatSupportResponse(type="inventory_list", data=data)
         return APIResponse(status=200, msg="Inventory fetched successfully", data=result)
+
+def no_tools_available(search_query: str)-> APIResponse[ChatSupportNoToolsResponse]:
+    result = ChatSupportNoToolsResponse(type="no_tools_available", data='No tools available to fetch the requested information.')
+    return APIResponse(status=200, msg="No tools available", data=result)
+
+def get_company_details(search_query: str):
+    """Search for a company and return its profile details.
+
+    Use this for requests about a company's address, contact information,
+    tax identifiers, or other profile fields. Search by company name or
+    description; the returned profile includes the requested details.
+
+    Args:
+        search_query: Company name or description keyword, such as "Havells".
+    """
+    try:
+        db = db_context.get()
+        payload = CompaniesListRequest(
+            search_query=search_query,
+            limit=1,
+            page_number=1,
+        )
+        response = get_companies_list_model(payload, db)
+        if response.status != 200:
+            logger.error(f"Error fetching company details: {response.msg}")
+            return response
+        else:
+            data = response.data
+            result = ChatSupportResponse(type="company_list", data=data)
+            return APIResponse(status=200, msg="Company details fetched successfully", data=result)
+    except Exception as e:
+        logger.error(f"Exception occurred while fetching company details: {str(e)}")
+        return APIResponse(status=500, msg=f"Failed to fetch company details: {str(e)}", data=f"Failed to fetch company details: {str(e)}")
 

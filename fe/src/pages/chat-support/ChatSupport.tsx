@@ -26,7 +26,7 @@ const initialMessages: ChatMessage[] = [
     role: 'assistant',
     response: {
       type: 'text',
-      data: 'Ask about inventory, company details, or a user profile.',
+      data: "Hi, I'm Laila. Ask about inventory, company details, or a user profile.",
     },
   },
 ]
@@ -336,11 +336,11 @@ function ChatSupport() {
     <main className="chat-support-page">
       <header className="chat-support-header">
         <p>SUPPORT</p>
-        <h1>Chat Support</h1>
-        <span>Ask about inventory, companies, and user profiles.</span>
+        <h1>Laila</h1>
+        <span>Your assistant for inventory, companies, and user profiles.</span>
       </header>
 
-      <section className="chat-support-panel" aria-label="Chat support">
+      <section className="chat-support-panel" aria-label="Chat with Laila">
         <div
           className="chat-conversation-area"
           role="log"
@@ -353,7 +353,7 @@ function ChatSupport() {
               key={message.id}
             >
               <div className="chat-message-avatar" aria-hidden="true">
-                {message.role === 'user' ? 'Y' : 'AI'}
+                {message.role === 'user' ? 'Y' : 'L'}
               </div>
               <div
                 className={`chat-message-bubble${message.error ? ' chat-message-error' : ''}`}

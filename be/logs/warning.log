@@ -753,3 +753,4 @@ Traceback (most recent call last):
 
 httpx.ReadTimeout
 2026-12-27 20:44:17.261 | WARNING  | google.genai.types:_get_text:8860 | Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-27 20:54:21.659 | WARNING  | google.genai.types:_get_text:8860 | Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.

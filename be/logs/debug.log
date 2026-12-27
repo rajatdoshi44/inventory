@@ -16005,3 +16005,172 @@ httpx.ReadTimeout
 2026-12-27 20:47:32.011 | DEBUG    | httpcore._trace:atrace:87 | close.started
 2026-12-27 20:47:32.011 | DEBUG    | httpcore._trace:atrace:87 | close.complete
 2026-12-27 20:47:32.012 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:50158 - "POST /chat-support/chat-support HTTP/1.1" 200
+2026-12-27 20:53:30.749 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:53:30.837 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:53:30.839 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:53:30.850 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:53:30.850 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:53:30.850 | INFO     | uvicorn.server:_serve:113 | Finished server process [41585]
+2026-12-27 20:53:30.938 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:53:30.939 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:53:30.939 | INFO     | uvicorn.server:_serve:113 | Finished server process [41584]
+2026-12-27 20:53:30.940 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:53:30.940 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:53:30.940 | INFO     | uvicorn.server:_serve:113 | Finished server process [41592]
+2026-12-27 20:53:31.004 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:53:31.046 | INFO     | uvicorn.server:shutdown:282 | Shutting down
+2026-12-27 20:53:31.104 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:53:31.105 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:53:31.105 | INFO     | uvicorn.server:_serve:113 | Finished server process [41591]
+2026-12-27 20:53:31.147 | INFO     | uvicorn.lifespan.on:shutdown:67 | Waiting for application shutdown.
+2026-12-27 20:53:31.147 | INFO     | uvicorn.lifespan.on:shutdown:76 | Application shutdown complete.
+2026-12-27 20:53:31.148 | INFO     | uvicorn.server:_serve:113 | Finished server process [41598]
+2026-12-27 20:53:31.262 | INFO     | uvicorn.server:_serve:103 | Started server process [56756]
+2026-12-27 20:53:31.262 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:53:31.263 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:53:31.267 | INFO     | uvicorn.server:_serve:103 | Started server process [56684]
+2026-12-27 20:53:31.268 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:53:31.268 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:53:31.337 | INFO     | uvicorn.server:_serve:103 | Started server process [56758]
+2026-12-27 20:53:31.338 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:53:31.338 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:53:31.516 | INFO     | uvicorn.server:_serve:103 | Started server process [56755]
+2026-12-27 20:53:31.516 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:53:31.516 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:53:31.639 | INFO     | uvicorn.server:_serve:103 | Started server process [56759]
+2026-12-27 20:53:31.640 | INFO     | uvicorn.lifespan.on:startup:48 | Waiting for application startup.
+2026-12-27 20:53:31.640 | INFO     | uvicorn.lifespan.on:startup:62 | Application startup complete.
+2026-12-27 20:54:19.947 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:53123 - "OPTIONS /chat-support/chat-support HTTP/1.1" 200
+2026-12-27 20:54:20.006 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.started host='localhost' port=8004 local_address=None timeout=5.0 socket_options=None
+2026-12-27 20:54:20.008 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x108e95160>
+2026-12-27 20:54:20.008 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:20.008 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.complete
+2026-12-27 20:54:20.008 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 20:54:20.008 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.complete
+2026-12-27 20:54:20.008 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:20.025 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 20:54:20.037 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.started host='generativelanguage.googleapis.com' port=443 local_address=None timeout=None socket_options=None
+2026-12-27 20:54:20.134 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x1154342f0>
+2026-12-27 20:54:20.134 | DEBUG    | httpcore2._trace:trace:45 | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x115260a70> server_hostname='generativelanguage.googleapis.com' timeout=None
+2026-12-27 20:54:20.203 | DEBUG    | httpcore2._trace:trace:45 | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x115332710>
+2026-12-27 20:54:20.203 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:20.203 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 20:54:20.203 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 20:54:20.204 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 20:54:20.204 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:21.643 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'X-Gemini-Service-Tier', b'standard'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:24:21 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=1403'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 20:54:21.644 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 20:54:21.644 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 20:54:21.645 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 20:54:21.645 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 20:54:21.645 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 20:54:21.659 | WARNING  | google.genai.types:_get_text:8860 | Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-27 20:54:21.659 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 20:54:21.672 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:21.672 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 20:54:21.672 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 20:54:21.672 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 20:54:21.672 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:22.842 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'X-Gemini-Service-Tier', b'standard'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:24:22 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=1124'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 20:54:22.843 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 20:54:22.843 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 20:54:22.848 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 20:54:22.850 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 20:54:22.850 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 20:54:22.852 | INFO     | google.genai.chats:send_message:353 | AFC remote call 2 is done.
+2026-12-27 20:54:22.869 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:22.869 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 20:54:22.869 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 20:54:22.869 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 20:54:22.869 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:24.200 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'X-Gemini-Service-Tier', b'standard'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:24:24 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=1238'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 20:54:24.201 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 20:54:24.201 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 20:54:24.202 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 20:54:24.202 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 20:54:24.202 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 20:54:24.204 | INFO     | google.genai.chats:send_message:353 | AFC remote call 3 is done.
+2026-12-27 20:54:24.204 | DEBUG    | httpcore2._trace:trace:45 | close.started
+2026-12-27 20:54:24.204 | DEBUG    | httpcore2._trace:trace:45 | close.complete
+2026-12-27 20:54:24.205 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:53125 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 20:54:24.206 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 27 Dec 2026 15:24:19 GMT'), (b'server', b'uvicorn'), (b'content-length', b'145'), (b'content-type', b'application/json')])
+2026-12-27 20:54:24.207 | INFO     | httpx._client:_send_single_request:1740 | HTTP Request: POST http://localhost:8004/chat-support "HTTP/1.1 200 OK"
+2026-12-27 20:54:24.207 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 20:54:24.207 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.complete
+2026-12-27 20:54:24.208 | DEBUG    | httpcore._trace:atrace:87 | response_closed.started
+2026-12-27 20:54:24.208 | DEBUG    | httpcore._trace:atrace:87 | response_closed.complete
+2026-12-27 20:54:24.208 | DEBUG    | httpcore._trace:atrace:87 | close.started
+2026-12-27 20:54:24.208 | DEBUG    | httpcore._trace:atrace:87 | close.complete
+2026-12-27 20:54:24.208 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:53123 - "POST /chat-support/chat-support HTTP/1.1" 200
+2026-12-27 20:54:46.773 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.started host='localhost' port=8004 local_address=None timeout=5.0 socket_options=None
+2026-12-27 20:54:46.775 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x10e01d310>
+2026-12-27 20:54:46.775 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:46.775 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.complete
+2026-12-27 20:54:46.775 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 20:54:46.776 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.complete
+2026-12-27 20:54:46.776 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:46.783 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 20:54:46.795 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.started host='generativelanguage.googleapis.com' port=443 local_address=None timeout=None socket_options=None
+2026-12-27 20:54:46.882 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x115333110>
+2026-12-27 20:54:46.882 | DEBUG    | httpcore2._trace:trace:45 | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x11528ca10> server_hostname='generativelanguage.googleapis.com' timeout=None
+2026-12-27 20:54:46.959 | DEBUG    | httpcore2._trace:trace:45 | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x11526eb10>
+2026-12-27 20:54:46.960 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:46.960 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 20:54:46.960 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 20:54:46.960 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 20:54:46.961 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 20:54:48.969 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'X-Gemini-Service-Tier', b'standard'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:24:48 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=1957'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 20:54:48.969 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 20:54:48.970 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 20:54:48.970 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 20:54:48.970 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 20:54:48.970 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 20:54:48.971 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 20:54:48.972 | DEBUG    | httpcore2._trace:trace:45 | close.started
+2026-12-27 20:54:48.972 | DEBUG    | httpcore2._trace:trace:45 | close.complete
+2026-12-27 20:54:48.973 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:53298 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 20:54:48.973 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 27 Dec 2026 15:24:46 GMT'), (b'server', b'uvicorn'), (b'content-length', b'167'), (b'content-type', b'application/json')])
+2026-12-27 20:54:48.974 | INFO     | httpx._client:_send_single_request:1740 | HTTP Request: POST http://localhost:8004/chat-support "HTTP/1.1 200 OK"
+2026-12-27 20:54:48.974 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 20:54:48.974 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.complete
+2026-12-27 20:54:48.974 | DEBUG    | httpcore._trace:atrace:87 | response_closed.started
+2026-12-27 20:54:48.975 | DEBUG    | httpcore._trace:atrace:87 | response_closed.complete
+2026-12-27 20:54:48.975 | DEBUG    | httpcore._trace:atrace:87 | close.started
+2026-12-27 20:54:48.975 | DEBUG    | httpcore._trace:atrace:87 | close.complete
+2026-12-27 20:54:48.975 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:53296 - "POST /chat-support/chat-support HTTP/1.1" 200
+2026-12-27 20:55:01.302 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.started host='localhost' port=8004 local_address=None timeout=5.0 socket_options=None
+2026-12-27 20:55:01.303 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x10e01e990>
+2026-12-27 20:55:01.303 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 20:55:01.304 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.complete
+2026-12-27 20:55:01.304 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 20:55:01.304 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.complete
+2026-12-27 20:55:01.304 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 20:55:01.311 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 20:55:01.323 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.started host='generativelanguage.googleapis.com' port=443 local_address=None timeout=None socket_options=None
+2026-12-27 20:55:01.420 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x115481350>
+2026-12-27 20:55:01.420 | DEBUG    | httpcore2._trace:trace:45 | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x11528ca10> server_hostname='generativelanguage.googleapis.com' timeout=None
+2026-12-27 20:55:01.497 | DEBUG    | httpcore2._trace:trace:45 | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x11530cdd0>
+2026-12-27 20:55:01.497 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 20:55:01.497 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 20:55:01.498 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 20:55:01.498 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 20:55:01.498 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 20:55:03.065 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'X-Gemini-Service-Tier', b'standard'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:25:03 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=1496'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 20:55:03.066 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 20:55:03.066 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 20:55:03.066 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 20:55:03.067 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 20:55:03.067 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 20:55:03.068 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 20:55:03.068 | DEBUG    | httpcore2._trace:trace:45 | close.started
+2026-12-27 20:55:03.069 | DEBUG    | httpcore2._trace:trace:45 | close.complete
+2026-12-27 20:55:03.070 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:53387 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 20:55:03.070 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 27 Dec 2026 15:25:00 GMT'), (b'server', b'uvicorn'), (b'content-length', b'177'), (b'content-type', b'application/json')])
+2026-12-27 20:55:03.071 | INFO     | httpx._client:_send_single_request:1740 | HTTP Request: POST http://localhost:8004/chat-support "HTTP/1.1 200 OK"
+2026-12-27 20:55:03.071 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 20:55:03.071 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.complete
+2026-12-27 20:55:03.071 | DEBUG    | httpcore._trace:atrace:87 | response_closed.started
+2026-12-27 20:55:03.072 | DEBUG    | httpcore._trace:atrace:87 | response_closed.complete
+2026-12-27 20:55:03.072 | DEBUG    | httpcore._trace:atrace:87 | close.started
+2026-12-27 20:55:03.072 | DEBUG    | httpcore._trace:atrace:87 | close.complete
+2026-12-27 20:55:03.072 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:53385 - "POST /chat-support/chat-support HTTP/1.1" 200

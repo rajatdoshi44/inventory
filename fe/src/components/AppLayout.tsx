@@ -94,7 +94,7 @@ function Sidebar({ open }: { open: boolean }) {
             <path d="M3 4.5A2.5 2.5 0 0 1 5.5 2h9A2.5 2.5 0 0 1 17 4.5v7a2.5 2.5 0 0 1-2.5 2.5H9l-4.5 3v-3.1A2.5 2.5 0 0 1 3 11.5z" />
             <path d="M6.5 7h7M6.5 10h4" />
           </svg>
-          <span>Chat Support</span>
+          <span>Laila</span>
         </a>
       </nav>
     </aside>

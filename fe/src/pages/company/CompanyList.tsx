@@ -26,6 +26,7 @@ function CompanyList() {
         const response = await listCompanies({
           limit: PAGE_SIZE,
           page_number: page,
+          search_query: '',
         })
 
         if (ignore) return

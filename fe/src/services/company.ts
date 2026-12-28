@@ -34,6 +34,7 @@ export interface Company {
 export interface CompanyListRequest {
   limit: number
   page_number: number
+  search_query: string
 }
 
 export interface CompanyListResponse {
@@ -72,7 +73,11 @@ export async function listAllCompanies(): Promise<Company[]> {
   let totalCompanies = 0
 
   do {
-    const response = await listCompanies({ limit, page_number: pageNumber })
+    const response = await listCompanies({
+      limit,
+      page_number: pageNumber,
+      search_query: '',
+    })
 
     if (response.status !== 200 || !response.data) {
       throw new Error(response.msg || 'Could not load companies.')

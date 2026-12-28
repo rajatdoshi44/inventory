@@ -1,6 +1,7 @@
 .chat-support-page {
   display: flex;
-  min-height: calc(100vh - 122px);
+  min-height: 0;
+  flex: 1;
   box-sizing: border-box;
   flex-direction: column;
   gap: 20px;
@@ -8,6 +9,7 @@
   color: #17211d;
   text-align: left;
   font-size: 14px;
+  overflow: hidden;
 }
 
 .chat-support-header {
@@ -40,7 +42,7 @@
 
 .chat-support-panel {
   display: flex;
-  min-height: 420px;
+  min-height: 0;
   flex: 1;
   flex-direction: column;
   overflow: hidden;
@@ -303,17 +305,12 @@
 
 @media (max-width: 760px) {
   .chat-support-page {
-    min-height: calc(100vh - 174px);
     gap: 16px;
     padding: 24px 16px;
   }
 
   .chat-support-header h1 {
     font-size: 26px;
-  }
-
-  .chat-support-panel {
-    min-height: 440px;
   }
 
   .chat-conversation-area {

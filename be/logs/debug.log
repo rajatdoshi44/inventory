@@ -16174,3 +16174,486 @@ httpx.ReadTimeout
 2026-12-27 20:55:03.072 | DEBUG    | httpcore._trace:atrace:87 | close.started
 2026-12-27 20:55:03.072 | DEBUG    | httpcore._trace:atrace:87 | close.complete
 2026-12-27 20:55:03.072 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:53385 - "POST /chat-support/chat-support HTTP/1.1" 200
+2026-12-27 21:02:58.200 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.started host='localhost' port=8004 local_address=None timeout=5.0 socket_options=None
+2026-12-27 21:02:58.201 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x108f29ba0>
+2026-12-27 21:02:58.202 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 21:02:58.202 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.complete
+2026-12-27 21:02:58.202 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 21:02:58.202 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.complete
+2026-12-27 21:02:58.202 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 21:02:58.208 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 21:02:58.215 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.started host='generativelanguage.googleapis.com' port=443 local_address=None timeout=None socket_options=None
+2026-12-27 21:02:59.529 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x1152a5150>
+2026-12-27 21:02:59.529 | DEBUG    | httpcore2._trace:trace:45 | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x1152d70c0> server_hostname='generativelanguage.googleapis.com' timeout=None
+2026-12-27 21:02:59.646 | DEBUG    | httpcore2._trace:trace:45 | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x1152a6250>
+2026-12-27 21:02:59.646 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 21:02:59.646 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 21:02:59.646 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 21:02:59.647 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 21:02:59.647 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:03.204 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.failed exception=ReadTimeout(TimeoutError())
+2026-12-27 21:03:03.205 | DEBUG    | httpcore._trace:atrace:87 | response_closed.started
+2026-12-27 21:03:03.205 | DEBUG    | httpcore._trace:atrace:87 | response_closed.complete
+2026-12-27 21:03:03.205 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:56461 - "POST /chat-support/chat-support HTTP/1.1" 500
+2026-12-27 21:03:03.205 | ERROR    | uvicorn.protocols.http.httptools_impl:run_asgi:427 | Exception in ASGI application
+
+Traceback (most recent call last):
+
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+                 │    │     │                    └ <Request [b'POST']>
+                 │    │     └ <function AsyncConnectionPool.handle_async_request at 0x108e5e2a0>
+                 │    └ <AsyncConnectionPool [Requests: 0 active, 0 queued | Connections: 0 active, 0 idle]>
+                 └ <httpx.AsyncHTTPTransport object at 0x108f289d0>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+                     │          └ <function AsyncHTTPConnection.handle_async_request at 0x108e5c670>
+                     └ <AsyncHTTPConnection ['http://localhost:8004', HTTP/1.1, CLOSED, Request Count: 1]>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpcore/_async/connection.py", line 103, in handle_async_request
+    return await self._connection.handle_async_request(request)
+                 │    │           │                    └ <Request [b'POST']>
+                 │    │           └ <function AsyncHTTP11Connection.handle_async_request at 0x108e2df30>
+                 │    └ <AsyncHTTP11Connection ['http://localhost:8004', CLOSED, Request Count: 1]>
+                 └ <AsyncHTTPConnection ['http://localhost:8004', HTTP/1.1, CLOSED, Request Count: 1]>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpcore/_async/http11.py", line 136, in handle_async_request
+    raise exc
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpcore/_async/http11.py", line 106, in handle_async_request
+    ) = await self._receive_response_headers(**kwargs)
+              │    │                           └ {'request': <Request [b'POST']>}
+              │    └ <function AsyncHTTP11Connection._receive_response_headers at 0x108e2e4b0>
+              └ <AsyncHTTP11Connection ['http://localhost:8004', CLOSED, Request Count: 1]>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpcore/_async/http11.py", line 177, in _receive_response_headers
+    event = await self._receive_event(timeout=timeout)
+                  │    │                      └ 5.0
+                  │    └ <function AsyncHTTP11Connection._receive_event at 0x108e2e770>
+                  └ <AsyncHTTP11Connection ['http://localhost:8004', CLOSED, Request Count: 1]>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpcore/_async/http11.py", line 217, in _receive_event
+    data = await self._network_stream.read(
+                 │    │               └ <function AnyIOStream.read at 0x108e6f7f0>
+                 │    └ <httpcore._backends.anyio.AnyIOStream object at 0x108f29ba0>
+                 └ <AsyncHTTP11Connection ['http://localhost:8004', CLOSED, Request Count: 1]>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpcore/_backends/anyio.py", line 32, in read
+    with map_exceptions(exc_map):
+         │              └ {<class 'TimeoutError'>: <class 'httpcore.ReadTimeout'>, <class 'anyio.BrokenResourceError'>: <class 'httpcore.ReadError'>, <...
+         └ <function map_exceptions at 0x108d6db10>
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    │    │   │     └ TimeoutError()
+    │    │   └ <method 'throw' of 'generator' objects>
+    │    └ <generator object map_exceptions at 0x108e79b40>
+    └ <contextlib._GeneratorContextManager object at 0x108edbd90>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+          └ <class 'httpcore.ReadTimeout'>
+
+httpcore.ReadTimeout
+
+
+The above exception was the direct cause of the following exception:
+
+
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 4
+               │     └ 7
+               └ <function _main at 0x1017f2c40>
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 4
+           │    └ <function BaseProcess._bootstrap at 0x1016a1170>
+           └ <SpawnProcess name='SpawnProcess-74' parent=85142 started>
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x1016a0510>
+    └ <SpawnProcess name='SpawnProcess-74' parent=85142 started>
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {'config': <uvicorn.config.Config object at 0x10179e120>, 'target': <bound method Server.run of <uvicorn.server.Server object...
+    │    │        │    │        └ <SpawnProcess name='SpawnProcess-74' parent=85142 started>
+    │    │        │    └ ()
+    │    │        └ <SpawnProcess name='SpawnProcess-74' parent=85142 started>
+    │    └ <function subprocess_started at 0x106982560>
+    └ <SpawnProcess name='SpawnProcess-74' parent=85142 started>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/uvicorn/_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+    │              └ [<socket.socket fd=3, family=2, type=1, proto=0, laddr=('127.0.0.1', 8000)>]
+    └ <bound method Server.run of <uvicorn.server.Server object at 0x1069d0590>>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/uvicorn/server.py", line 86, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           │           │    │             │                      │    │      └ <function Config.get_loop_factory at 0x1067d9640>
+           │           │    │             │                      │    └ <uvicorn.config.Config object at 0x10179e120>
+           │           │    │             │                      └ <uvicorn.server.Server object at 0x1069d0590>
+           │           │    │             └ [<socket.socket fd=3, family=2, type=1, proto=0, laddr=('127.0.0.1', 8000)>]
+           │           │    └ <function Server.serve at 0x10694e090>
+           │           └ <uvicorn.server.Server object at 0x1069d0590>
+           └ <function run at 0x1063f9f30>
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 205, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x106986a70>
+           │      └ <function Runner.run at 0x1063fa350>
+           └ <asyncio.runners.Runner object at 0x1069d17f0>
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 128, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/pytho...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x1069e1bd0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x1069d17f0>
+> File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/uvicorn/protocols/http/httptools_impl.py", line 422, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x108c22e40>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d38640>>
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+                 │    └ <fastapi.applications.FastAPI object at 0x1069d0c20>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x108c22e40>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/applications.py", line 1194, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d38640>>
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d38640>>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x108c23cb0>
+          └ <fastapi.applications.FastAPI object at 0x1069d0c20>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x108d3c720>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <fastapi.telemetry._asgi.ExceptionTelemetryMiddleware object at 0x108c23b60>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x108c23cb0>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x108d3c720>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.cors.CORSMiddleware object at 0x108c23a10>
+          └ <fastapi.telemetry._asgi.ExceptionTelemetryMiddleware object at 0x108c23b60>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+          │    │               │      │        │                     └ Headers({'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '16', 'sec-ch-ua-platform': '"macOS"', 'user...
+          │    │               │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x108d3c720>
+          │    │               │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │    │               └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <function CORSMiddleware.simple_response at 0x108715640>
+          └ <starlette.middleware.cors.CORSMiddleware object at 0x108c23a10>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+          │    │   │      │        └ functools.partial(<bound method CORSMiddleware.send of <starlette.middleware.cors.CORSMiddleware object at 0x108c23a10>>, sen...
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x108c238c0>
+          └ <starlette.middleware.cors.CORSMiddleware object at 0x108c23a10>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ functools.partial(<bound method CORSMiddleware.send of <starlette.middleware.cors.CORSMiddleware object at 0x108c23a10>>, sen...
+          │                            │    │    │     │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    │    └ <starlette.requests.Request object at 0x108e29f20>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x108c23620>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x108c238c0>
+          └ <function wrap_app_handling_exceptions at 0x10861aa30>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x108d3c5c0>
+          │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x108c23620>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x108d3c5c0>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <fastapi.routing.APIRouter object at 0x108d30050>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x108c23620>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/starlette/routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x108d3c5c0>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <bound method APIRouter.app of <fastapi.routing.APIRouter object at 0x108d30050>>
+          └ <fastapi.routing.APIRouter object at 0x108d30050>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x108d3c5c0>
+          │     │      │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │     └ <function _IncludedRouter.handle at 0x108684eb0>
+          └ _IncludedRouter(original_router=<fastapi.routing.APIRouter object at 0x108afcd70>, include_context=_RouterIncludeContext(incl...
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 1839, in handle
+    await self.original_router.handle(scope, receive, send)
+          │    │               │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x108d3c5c0>
+          │    │               │      │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │    │               │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    │               └ <function APIRouter.handle at 0x108695430>
+          │    └ <fastapi.routing.APIRouter object at 0x108afcd70>
+          └ _IncludedRouter(original_router=<fastapi.routing.APIRouter object at 0x108afcd70>, include_context=_RouterIncludeContext(incl...
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 2894, in handle
+    await included_router._handle_selected(scope, receive, send)
+          │               │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x108d3c5c0>
+          │               │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │               │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │               └ <function _IncludedRouter._handle_selected at 0x108685010>
+          └ _IncludedRouter(original_router=<fastapi.routing.APIRouter object at 0x108afcd70>, include_context=_RouterIncludeContext(incl...
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 1865, in _handle_selected
+    await original_route.handle(scope, receive, send)
+          │              │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x108d3c5c0>
+          │              │      │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │              │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │              └ <function APIRoute.handle at 0x108669dd0>
+          └ APIRoute(path='/{service}/{path:path}', name='gateway', methods=['DELETE', 'GET', 'PATCH', 'POST', 'PUT'])
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 1328, in handle
+    await effective_context.app(scope, receive, send)
+          │                 │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x108d3c5c0>
+          │                 │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │                 │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                 └ <function request_response.<locals>.app at 0x108d3d9b0>
+          └ _EffectiveRouteContext(original_route=APIRoute(path='/{service}/{path:path}', name='gateway', methods=['DELETE', 'GET', 'PATC...
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x108d3c5c0>
+          │                            │    │        │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    └ <starlette.requests.Request object at 0x108e2a690>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x108d3c510>
+          └ <function wrap_app_handling_exceptions at 0x10861aa30>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x108d3da60>
+          │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x108d386...
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <function request_response.<locals>.app.<locals>.app at 0x108d3c510>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 152, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x108e2a690>
+                     └ <function get_request_handler.<locals>.app at 0x108d3d850>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x108668250>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 372, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'service': 'chat-support', 'path': 'chat-support', 'request': <starlette.requests.Request object at 0x108e2a690>}
+                 │         └ <member 'call' of 'Dependant' objects>
+                 └ Dependant(path_params=[ModelField(field_info=Path(PydanticUndefined), name='service', mode='validation', config=None), ModelF...
+
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/services/gateway/route.py", line 19, in gateway
+    proxy_resp = await client.request(
+                       │      └ <function AsyncClient.request at 0x10887f3d0>
+                       └ <httpx.AsyncClient object at 0x108e4be10>
+
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpx/_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+                 │    │    │             │                      └ <httpx._client.UseClientDefault object at 0x10873fa10>
+                 │    │    │             └ <httpx._client.UseClientDefault object at 0x10873fa10>
+                 │    │    └ <Request('POST', 'http://localhost:8004/chat-support')>
+                 │    └ <function AsyncClient.send at 0x10887f740>
+                 └ <httpx.AsyncClient object at 0x108e4be10>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpx/_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+                     │    └ <function AsyncClient._send_handling_auth at 0x10887f8a0>
+                     └ <httpx.AsyncClient object at 0x108e4be10>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpx/_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+                     │    └ <function AsyncClient._send_handling_redirects at 0x10887fa00>
+                     └ <httpx.AsyncClient object at 0x108e4be10>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpx/_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+                     │    │                    └ <Request('POST', 'http://localhost:8004/chat-support')>
+                     │    └ <function AsyncClient._send_single_request at 0x10887fb60>
+                     └ <httpx.AsyncClient object at 0x108e4be10>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpx/_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+                     │         │                    └ <Request('POST', 'http://localhost:8004/chat-support')>
+                     │         └ <function AsyncHTTPTransport.handle_async_request at 0x108870b40>
+                     └ <httpx.AsyncHTTPTransport object at 0x108f289d0>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         └ <function map_httpcore_exceptions at 0x108853530>
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    │    │   │     └ ReadTimeout(TimeoutError())
+    │    │   └ <method 'throw' of 'generator' objects>
+    │    └ <generator object map_httpcore_exceptions at 0x108e79240>
+    └ <contextlib._GeneratorContextManager object at 0x108edba80>
+  File "/Users/rajatkumardoshi/Desktop/learn/inventory/be/.venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+          │          └ ''
+          └ <class 'httpx.ReadTimeout'>
+
+httpx.ReadTimeout
+2026-12-27 21:03:04.039 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'X-Gemini-Service-Tier', b'standard'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:33:03 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=4302'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 21:03:04.040 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 21:03:04.040 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 21:03:04.040 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 21:03:04.040 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 21:03:04.041 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 21:03:04.042 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 21:03:04.042 | DEBUG    | httpcore2._trace:trace:45 | close.started
+2026-12-27 21:03:04.042 | DEBUG    | httpcore2._trace:trace:45 | close.complete
+2026-12-27 21:03:11.306 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.started host='localhost' port=8004 local_address=None timeout=5.0 socket_options=None
+2026-12-27 21:03:11.308 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x108f29940>
+2026-12-27 21:03:11.308 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:11.308 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.complete
+2026-12-27 21:03:11.308 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 21:03:11.309 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.complete
+2026-12-27 21:03:11.309 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:11.317 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 21:03:11.327 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.started host='generativelanguage.googleapis.com' port=443 local_address=None timeout=None socket_options=None
+2026-12-27 21:03:11.780 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x1152d1450>
+2026-12-27 21:03:11.780 | DEBUG    | httpcore2._trace:trace:45 | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x1152d73e0> server_hostname='generativelanguage.googleapis.com' timeout=None
+2026-12-27 21:03:11.933 | DEBUG    | httpcore2._trace:trace:45 | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x1152d1650>
+2026-12-27 21:03:11.933 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:11.933 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 21:03:11.933 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 21:03:11.934 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 21:03:11.934 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:15.410 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'X-Gemini-Service-Tier', b'standard'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:33:15 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=3407'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 21:03:15.410 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 21:03:15.411 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 21:03:15.411 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 21:03:15.411 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 21:03:15.412 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 21:03:15.412 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 21:03:15.413 | DEBUG    | httpcore2._trace:trace:45 | close.started
+2026-12-27 21:03:15.413 | DEBUG    | httpcore2._trace:trace:45 | close.complete
+2026-12-27 21:03:15.414 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:56545 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 21:03:15.415 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 27 Dec 2026 15:33:10 GMT'), (b'server', b'uvicorn'), (b'content-length', b'147'), (b'content-type', b'application/json')])
+2026-12-27 21:03:15.415 | INFO     | httpx._client:_send_single_request:1740 | HTTP Request: POST http://localhost:8004/chat-support "HTTP/1.1 200 OK"
+2026-12-27 21:03:15.415 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 21:03:15.415 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.complete
+2026-12-27 21:03:15.416 | DEBUG    | httpcore._trace:atrace:87 | response_closed.started
+2026-12-27 21:03:15.416 | DEBUG    | httpcore._trace:atrace:87 | response_closed.complete
+2026-12-27 21:03:15.416 | DEBUG    | httpcore._trace:atrace:87 | close.started
+2026-12-27 21:03:15.416 | DEBUG    | httpcore._trace:atrace:87 | close.complete
+2026-12-27 21:03:15.416 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:56543 - "POST /chat-support/chat-support HTTP/1.1" 200
+2026-12-27 21:03:29.690 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.started host='localhost' port=8004 local_address=None timeout=5.0 socket_options=None
+2026-12-27 21:03:29.691 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x108efe7b0>
+2026-12-27 21:03:29.692 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:29.692 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.complete
+2026-12-27 21:03:29.692 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 21:03:29.692 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.complete
+2026-12-27 21:03:29.692 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:29.700 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 21:03:29.712 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.started host='generativelanguage.googleapis.com' port=443 local_address=None timeout=None socket_options=None
+2026-12-27 21:03:29.802 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x115438d70>
+2026-12-27 21:03:29.802 | DEBUG    | httpcore2._trace:trace:45 | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x1151f1e50> server_hostname='generativelanguage.googleapis.com' timeout=None
+2026-12-27 21:03:29.890 | DEBUG    | httpcore2._trace:trace:45 | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x1154387d0>
+2026-12-27 21:03:29.890 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:29.890 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 21:03:29.890 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 21:03:29.891 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 21:03:29.891 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:31.514 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'X-Gemini-Service-Tier', b'standard'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:33:31 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=1567'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 21:03:31.515 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 21:03:31.515 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 21:03:31.515 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 21:03:31.516 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 21:03:31.516 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 21:03:31.517 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 21:03:31.532 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:31.533 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 21:03:31.533 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 21:03:31.533 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 21:03:31.533 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:34.404 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'X-Gemini-Service-Tier', b'standard'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:33:34 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=2820'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 21:03:34.404 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 21:03:34.405 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 21:03:34.405 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 21:03:34.405 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 21:03:34.406 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 21:03:34.407 | INFO     | google.genai.chats:send_message:353 | AFC remote call 2 is done.
+2026-12-27 21:03:34.407 | DEBUG    | httpcore2._trace:trace:45 | close.started
+2026-12-27 21:03:34.407 | DEBUG    | httpcore2._trace:trace:45 | close.complete
+2026-12-27 21:03:34.408 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:56662 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 21:03:34.409 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 27 Dec 2026 15:33:29 GMT'), (b'server', b'uvicorn'), (b'content-length', b'159'), (b'content-type', b'application/json')])
+2026-12-27 21:03:34.409 | INFO     | httpx._client:_send_single_request:1740 | HTTP Request: POST http://localhost:8004/chat-support "HTTP/1.1 200 OK"
+2026-12-27 21:03:34.409 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 21:03:34.409 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.complete
+2026-12-27 21:03:34.410 | DEBUG    | httpcore._trace:atrace:87 | response_closed.started
+2026-12-27 21:03:34.410 | DEBUG    | httpcore._trace:atrace:87 | response_closed.complete
+2026-12-27 21:03:34.410 | DEBUG    | httpcore._trace:atrace:87 | close.started
+2026-12-27 21:03:34.410 | DEBUG    | httpcore._trace:atrace:87 | close.complete
+2026-12-27 21:03:34.410 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:56660 - "POST /chat-support/chat-support HTTP/1.1" 200
+2026-12-27 21:03:44.738 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.started host='localhost' port=8004 local_address=None timeout=5.0 socket_options=None
+2026-12-27 21:03:44.739 | DEBUG    | httpcore._trace:atrace:87 | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x108ed79b0>
+2026-12-27 21:03:44.739 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:44.740 | DEBUG    | httpcore._trace:atrace:87 | send_request_headers.complete
+2026-12-27 21:03:44.740 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 21:03:44.740 | DEBUG    | httpcore._trace:atrace:87 | send_request_body.complete
+2026-12-27 21:03:44.740 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:44.748 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 21:03:44.760 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.started host='generativelanguage.googleapis.com' port=443 local_address=None timeout=None socket_options=None
+2026-12-27 21:03:44.810 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x1152f7bd0>
+2026-12-27 21:03:44.810 | DEBUG    | httpcore2._trace:trace:45 | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x11520a2d0> server_hostname='generativelanguage.googleapis.com' timeout=None
+2026-12-27 21:03:44.884 | DEBUG    | httpcore2._trace:trace:45 | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x1152f7230>
+2026-12-27 21:03:44.884 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:44.885 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 21:03:44.885 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 21:03:44.885 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 21:03:44.885 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:46.274 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'X-Gemini-Service-Tier', b'standard'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:33:46 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=1314'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 21:03:46.274 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 21:03:46.274 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 21:03:46.274 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 21:03:46.274 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 21:03:46.275 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 21:03:46.275 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 21:03:46.284 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:46.284 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 21:03:46.285 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 21:03:46.285 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 21:03:46.285 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:47.441 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 503, b'Service Unavailable', [(b'X-Gemini-Service-Tier', b'standard'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:33:47 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=1106'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 21:03:47.441 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-27 21:03:47.442 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 21:03:47.442 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 21:03:47.442 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 21:03:47.442 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 21:03:47.442 | WARNING  | services.chat_support.model:chat_support_model:49 | Gemini model gemini-3.5-flash-lite is unavailable; retrying with gemini-3.5-flash-lite
+2026-12-27 21:03:47.446 | INFO     | google.genai.chats:send_message:328 | AFC is enabled with max remote calls: 10.
+2026-12-27 21:03:47.452 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.started host='generativelanguage.googleapis.com' port=443 local_address=None timeout=None socket_options=None
+2026-12-27 21:03:47.504 | DEBUG    | httpcore2._trace:trace:45 | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x11544da50>
+2026-12-27 21:03:47.504 | DEBUG    | httpcore2._trace:trace:45 | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x115208a60> server_hostname='generativelanguage.googleapis.com' timeout=None
+2026-12-27 21:03:47.582 | DEBUG    | httpcore2._trace:trace:45 | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x11523a090>
+2026-12-27 21:03:47.582 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:47.582 | DEBUG    | httpcore2._trace:trace:45 | send_request_headers.complete
+2026-12-27 21:03:47.582 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.started request=<Request [b'POST']>
+2026-12-27 21:03:47.583 | DEBUG    | httpcore2._trace:trace:45 | send_request_body.complete
+2026-12-27 21:03:47.583 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-27 21:03:49.037 | DEBUG    | httpcore2._trace:trace:45 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'X-Gemini-Service-Tier', b'standard'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Vary', b'Origin'), (b'Vary', b'X-Origin'), (b'Vary', b'Referer'), (b'Content-Encoding', b'gzip'), (b'Date', b'Sun, 27 Dec 2026 15:33:48 GMT'), (b'Server', b'scaffolding on HTTPServer2'), (b'X-XSS-Protection', b'0'), (b'X-Frame-Options', b'SAMEORIGIN'), (b'X-Content-Type-Options', b'nosniff'), (b'Server-Timing', b'gfet4t7; dur=1368'), (b'Alt-Svc', b'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'), (b'Transfer-Encoding', b'chunked')])
+2026-12-27 21:03:49.038 | INFO     | httpx2._client:_send_single_request:1084 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-27 21:03:49.038 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 21:03:49.395 | DEBUG    | httpcore2._trace:trace:45 | receive_response_body.complete
+2026-12-27 21:03:49.396 | DEBUG    | httpcore2._trace:trace:45 | response_closed.started
+2026-12-27 21:03:49.396 | DEBUG    | httpcore2._trace:trace:45 | response_closed.complete
+2026-12-27 21:03:49.397 | INFO     | google.genai.chats:send_message:353 | AFC remote call 1 is done.
+2026-12-27 21:03:49.397 | DEBUG    | httpcore2._trace:trace:45 | close.started
+2026-12-27 21:03:49.397 | DEBUG    | httpcore2._trace:trace:45 | close.complete
+2026-12-27 21:03:49.398 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:56764 - "POST /chat-support HTTP/1.1" 200
+2026-12-27 21:03:49.399 | DEBUG    | httpcore._trace:atrace:87 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 27 Dec 2026 15:33:44 GMT'), (b'server', b'uvicorn'), (b'content-length', b'141'), (b'content-type', b'application/json')])
+2026-12-27 21:03:49.399 | INFO     | httpx._client:_send_single_request:1740 | HTTP Request: POST http://localhost:8004/chat-support "HTTP/1.1 200 OK"
+2026-12-27 21:03:49.400 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.started request=<Request [b'POST']>
+2026-12-27 21:03:49.400 | DEBUG    | httpcore._trace:atrace:87 | receive_response_body.complete
+2026-12-27 21:03:49.400 | DEBUG    | httpcore._trace:atrace:87 | response_closed.started
+2026-12-27 21:03:49.400 | DEBUG    | httpcore._trace:atrace:87 | response_closed.complete
+2026-12-27 21:03:49.400 | DEBUG    | httpcore._trace:atrace:87 | close.started
+2026-12-27 21:03:49.400 | DEBUG    | httpcore._trace:atrace:87 | close.complete
+2026-12-27 21:03:49.400 | INFO     | uvicorn.protocols.http.httptools_impl:send:482 | 127.0.0.1:56762 - "POST /chat-support/chat-support HTTP/1.1" 200

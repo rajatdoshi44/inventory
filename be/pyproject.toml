@@ -28,4 +28,7 @@ members = [
     "services/users",
     "services/gateway",
     "services/chat_support",
+    "services/agents/low_stock_reminder",
+    "services/agents/order_product",
+    "services/agents/telegram",
 ]

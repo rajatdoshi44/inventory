@@ -9,6 +9,9 @@ members = [
     "company",
     "gateway",
     "industry",
+    "low-stock-reminder",
+    "order-product",
+    "telegram",
     "users",
 ]
 
@@ -1223,6 +1226,11 @@ wheels = [
 ]
 
 [[package]]
+name = "low-stock-reminder"
+version = "0.1.0"
+source = { virtual = "services/agents/low_stock_reminder" }
+
+[[package]]
 name = "markdown-it-py"
 version = "4.3.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1551,6 +1559,11 @@ sdist = { url = "https://files.pythonhosted.org/packages/37/3f/50f95972b50e8e353
 wheels = [
     { url = "https://files.pythonhosted.org/packages/67/bd/6bf33ed31521c565931c037e9e81bac47c1acb000e850c6e24220e2a0c00/opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl", hash = "sha256:4cbe61e5f9275d57ab31708446e7938ef4291ebbe6a7fca6f7a629c5acae87d8", size = 206280, upload-time = "2026-10-29T17:29:35.062Z" },
 ]
+
+[[package]]
+name = "order-product"
+version = "0.1.0"
+source = { virtual = "services/agents/order_product" }
 
 [[package]]
 name = "packaging"
@@ -2287,6 +2300,11 @@ sdist = { url = "https://files.pythonhosted.org/packages/48/bb/3d8757f21e9a53d90
 wheels = [
     { url = "https://files.pythonhosted.org/packages/88/2e/947cfe02def9371c07cd5bf5b6b61c829e9aecb9904db02a66cfafbc1eec/starlette-1.10.0-py3-none-any.whl", hash = "sha256:478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4", size = 80571, upload-time = "2026-10-24T15:04:10.371Z" },
 ]
+
+[[package]]
+name = "telegram"
+version = "0.1.0"
+source = { virtual = "services/agents/telegram" }
 
 [[package]]
 name = "tenacity"

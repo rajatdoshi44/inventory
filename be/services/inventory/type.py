@@ -1,4 +1,4 @@
-from pydantic import BaseModel
+from pydantic import BaseModel,ConfigDict
 
 
 class CreateInventoryRequest(BaseModel):
@@ -29,6 +29,7 @@ class InventoryListRequest(BaseModel):
     limit: int  
 
 class Inventory(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
     product_id: int
     product_name: str
     product_description : str

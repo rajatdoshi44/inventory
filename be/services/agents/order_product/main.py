@@ -1,5 +1,5 @@
 def main():
-    print("Hello from agents!")
+    print("Hello from order-product!")
 
 
 if __name__ == "__main__":

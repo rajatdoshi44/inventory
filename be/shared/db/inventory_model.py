@@ -31,15 +31,3 @@ class Inventory(Base):
             ),
         ),
     )
-
-
-class RestockReport(Base):
-    __tablename__ = "RESTOCK_REPORTS"
-
-    restock_report_id = Column(Integer, primary_key=True, index=True)
-    restock_report_name = Column(String, nullable=True)
-    # List of product id
-    restock = Column(ARRAY(JSON), nullable=False)
-    report_status = Column(String, nullable=False)
-    user_created_at = Column(DateTime(timezone=True), server_default=func.now(), nullable=False)
-
